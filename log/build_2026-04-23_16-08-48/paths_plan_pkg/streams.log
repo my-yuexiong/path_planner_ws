@@ -1,0 +1,54 @@
+[0.042s] Invoking command in '/home/yx/path_planner_ws/build/paths_plan_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake /home/yx/path_planner_ws/src/paths_plan_pkg -DCMAKE_INSTALL_PREFIX=/home/yx/path_planner_ws/install/paths_plan_pkg
+[0.424s] -- The C compiler identification is GNU 11.4.0
+[0.623s] -- The CXX compiler identification is GNU 11.4.0
+[0.646s] -- Detecting C compiler ABI info
+[0.799s] -- Detecting C compiler ABI info - done
+[0.809s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.812s] -- Detecting C compile features
+[0.815s] -- Detecting C compile features - done
+[0.820s] -- Detecting CXX compiler ABI info
+[0.992s] -- Detecting CXX compiler ABI info - done
+[1.002s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.004s] -- Detecting CXX compile features
+[1.004s] -- Detecting CXX compile features - done
+[1.035s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.298s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.549s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[1.690s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.705s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.730s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.765s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.807s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.930s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.940s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.164s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.208s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.269s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.301s] -- Looking for pthread.h
+[2.436s] -- Looking for pthread.h - found
+[2.438s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.558s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.559s] -- Found Threads: TRUE  
+[2.676s] -- Found my_interfaces_pkg: 0.0.0 (/home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake)
+[2.696s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.842s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.843s] -- Configured cppcheck include dirs: /home/yx/path_planner_ws/src/paths_plan_pkg/include
+[2.843s] -- Configured cppcheck exclude dirs and/or files: 
+[2.848s] -- Added test 'lint_cmake' to check CMake code style
+[2.849s] -- Added test 'uncrustify' to check C / C++ code style
+[2.849s] -- Configured uncrustify additional arguments: 
+[2.850s] -- Added test 'xmllint' to check XML markup files
+[2.854s] -- Configuring done
+[2.874s] -- Generating done
+[2.879s] -- Build files have been written to: /home/yx/path_planner_ws/build/paths_plan_pkg
+[2.908s] Invoked command in '/home/yx/path_planner_ws/build/paths_plan_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake /home/yx/path_planner_ws/src/paths_plan_pkg -DCMAKE_INSTALL_PREFIX=/home/yx/path_planner_ws/install/paths_plan_pkg
+[2.909s] Invoking command in '/home/yx/path_planner_ws/build/paths_plan_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/paths_plan_pkg -- -j2 -l2
+[3.043s] [ 50%] [32mBuilding CXX object CMakeFiles/paths_plan.dir/src/main.cpp.o[0m
+[6.533s] [100%] [32m[1mLinking CXX executable paths_plan[0m
+[6.732s] /usr/bin/ld: CMakeFiles/paths_plan.dir/src/main.cpp.o: in function `void __gnu_cxx::new_allocator<PathsPlan>::construct<PathsPlan>(PathsPlan*)':
+[6.732s] main.cpp:(.text._ZN9__gnu_cxx13new_allocatorI9PathsPlanE9constructIS1_JEEEvPT_DpOT0_[_ZN9__gnu_cxx13new_allocatorI9PathsPlanE9constructIS1_JEEEvPT_DpOT0_]+0x31): undefined reference to `PathsPlan::PathsPlan()'
+[6.745s] collect2: error: ld returned 1 exit status
+[6.750s] gmake[2]: *** [CMakeFiles/paths_plan.dir/build.make:159: paths_plan] Error 1
+[6.750s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/paths_plan.dir/all] Error 2
+[6.751s] gmake: *** [Makefile:146: all] Error 2
+[6.758s] Invoked command in '/home/yx/path_planner_ws/build/paths_plan_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/paths_plan_pkg -- -j2 -l2

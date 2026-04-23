@@ -18,6 +18,7 @@ include_directories(include)
 add_executable(
   paths_plan
   src/main.cpp
+  src/paths_plan.cpp
 )
 
 ament_target_dependencies(

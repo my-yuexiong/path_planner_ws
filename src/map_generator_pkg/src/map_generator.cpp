@@ -2,18 +2,18 @@
 
 MapGenerator::MapGenerator(int w, int h, int p):Node("map_generator"), width(w), height(h), percent(p)
 {
-    this->map_ = new GridMap(w, h);
-    map_->randomObstacles(p);
+    // this->map_ = new GridMap(w, h);
+    // map_->randomObstacles(p);
     
-    // std::vector<std::vector<int>> my_map = {
-    //     {0, 0, 1, 0, 0},
-    //     {0, 0, 1, 0, 0},
-    //     {0, 0, 0, 0, 0},
-    //     {0, 1, 1, 1, 0},
-    //     {0, 0, 0, 0, 0}
-    // };
-    // this->map_ = new GridMap();
-    // map_->setMap(my_map);
+    std::vector<std::vector<int>> my_map = {
+        {0, 0, 1, 0, 0},
+        {0, 0, 1, 0, 0},
+        {0, 0, 0, 0, 0},
+        {0, 1, 1, 1, 0},
+        {0, 0, 0, 0, 0}
+    };
+    this->map_ = new GridMap();
+    map_->setMap(my_map);
 
     this->width = this->map_->getWidth();
     this->height = this->map_->getHeight();

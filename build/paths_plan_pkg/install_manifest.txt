@@ -1,0 +1,16 @@
+/home/yx/path_planner_ws/install/paths_plan_pkg/lib/paths_plan_pkg/paths_plan
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/ament_index/resource_index/package_run_dependencies/paths_plan_pkg
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/ament_index/resource_index/parent_prefix_path/paths_plan_pkg
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/environment/ament_prefix_path.sh
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/environment/ament_prefix_path.dsv
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/environment/path.sh
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/environment/path.dsv
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/local_setup.bash
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/local_setup.sh
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/local_setup.zsh
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/local_setup.dsv
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/package.dsv
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/ament_index/resource_index/packages/paths_plan_pkg
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/cmake/paths_plan_pkgConfig.cmake
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/cmake/paths_plan_pkgConfig-version.cmake
+/home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/package.xml

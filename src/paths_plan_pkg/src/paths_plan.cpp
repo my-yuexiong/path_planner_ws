@@ -42,7 +42,7 @@ void PathsPlan::handle_request(const std::shared_ptr<my_interfaces_pkg::srv::Pat
     RCLCPP_INFO(this->get_logger(), "Robot %d: (%d, %d)-->(%d, %d)", id, start.x, start.y, goal.x, goal.y);
 
     std::vector<Pose> path = plan(start, goal);
-    for(int i = 0; i < path.size(); i++)
+    for(size_t i = 0; i < path.size(); i++)
     {
         response->x.push_back(path[i].x);
         response->y.push_back(path[i].y);
@@ -96,7 +96,7 @@ std::vector<Pose> PathsPlan::plan(const Pose& start, const Pose& goal)
             path.push_back(start);
             std::reverse(path.begin(), path.end());
 
-            for(int t = 0; t < path.size(); t++)
+            for(size_t t = 0; t < path.size(); t++)
             {
                 occupied[t].insert(path[t]);
                 if(t > 0) edge_occupied[t].insert({path[t-1], path[t]});

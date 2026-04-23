@@ -1,0 +1,6 @@
+/usr/bin/ld: CMakeFiles/paths_plan.dir/src/main.cpp.o: in function `void __gnu_cxx::new_allocator<PathsPlan>::construct<PathsPlan>(PathsPlan*)':
+main.cpp:(.text._ZN9__gnu_cxx13new_allocatorI9PathsPlanE9constructIS1_JEEEvPT_DpOT0_[_ZN9__gnu_cxx13new_allocatorI9PathsPlanE9constructIS1_JEEEvPT_DpOT0_]+0x31): undefined reference to `PathsPlan::PathsPlan()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/paths_plan.dir/build.make:159: paths_plan] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/paths_plan.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
