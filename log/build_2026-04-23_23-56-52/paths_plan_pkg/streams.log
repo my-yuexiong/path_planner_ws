@@ -1,0 +1,27 @@
+[0.033s] Invoking command in '/home/yx/path_planner_ws/build/paths_plan_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/paths_plan_pkg -- -j2 -l2
+[0.228s] [35m[1mConsolidate compiler generated dependencies of target paths_plan[0m
+[0.277s] [ 33%] [32mBuilding CXX object CMakeFiles/paths_plan.dir/src/paths_plan.cpp.o[0m
+[0.290s] [ 66%] [32mBuilding CXX object CMakeFiles/paths_plan.dir/src/main.cpp.o[0m
+[14.662s] [100%] [32m[1mLinking CXX executable paths_plan[0m
+[15.342s] [100%] Built target paths_plan
+[15.359s] Invoked command in '/home/yx/path_planner_ws/build/paths_plan_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/paths_plan_pkg -- -j2 -l2
+[15.387s] Invoking command in '/home/yx/path_planner_ws/build/paths_plan_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/paths_plan_pkg
+[15.401s] -- Install configuration: ""
+[15.402s] -- Installing: /home/yx/path_planner_ws/install/paths_plan_pkg/lib/paths_plan_pkg/paths_plan
+[15.413s] -- Set runtime path of "/home/yx/path_planner_ws/install/paths_plan_pkg/lib/paths_plan_pkg/paths_plan" to ""
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/ament_index/resource_index/package_run_dependencies/paths_plan_pkg
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/ament_index/resource_index/parent_prefix_path/paths_plan_pkg
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/environment/ament_prefix_path.sh
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/environment/ament_prefix_path.dsv
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/environment/path.sh
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/environment/path.dsv
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/local_setup.bash
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/local_setup.sh
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/local_setup.zsh
+[15.413s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/local_setup.dsv
+[15.413s] -- Installing: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/package.dsv
+[15.416s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/ament_index/resource_index/packages/paths_plan_pkg
+[15.416s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/cmake/paths_plan_pkgConfig.cmake
+[15.416s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/cmake/paths_plan_pkgConfig-version.cmake
+[15.416s] -- Up-to-date: /home/yx/path_planner_ws/install/paths_plan_pkg/share/paths_plan_pkg/package.xml
+[15.418s] Invoked command in '/home/yx/path_planner_ws/build/paths_plan_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/paths_plan_pkg

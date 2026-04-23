@@ -10,7 +10,7 @@ PathsPlan::PathsPlan():Node("paths_plan")
     );
 
     this->marker_pub_ = this->create_publisher<visualization_msgs::msg::Marker>("/robot_marker", 10);
-    this->timer_ = this->create_wall_timer(std::chrono::milliseconds(100), std::bind(&PathsPlan::timer_callback, this));
+    this->timer_ = this->create_wall_timer(std::chrono::milliseconds(500), std::bind(&PathsPlan::timer_callback, this));
 }
 
 void PathsPlan::map_callback(const my_interfaces_pkg::msg::GridMap::SharedPtr msg)
@@ -42,6 +42,9 @@ void PathsPlan::handle_request(const std::shared_ptr<my_interfaces_pkg::srv::Pat
     start = {request->start_x, request->start_y};
     goal = {request->goal_x, request->goal_y};
     start_goal_list_[id] = {start, goal};
+
+    robot_time_[id] = 0;
+
     RCLCPP_INFO(this->get_logger(), "Robot %d: (%d, %d)-->(%d, %d)", id, start.x, start.y, goal.x, goal.y);
 
     std::vector<Pose> path = plan(start, goal);
@@ -76,12 +79,14 @@ void PathsPlan::handle_request(const std::shared_ptr<my_interfaces_pkg::srv::Pat
 
 void PathsPlan::timer_callback()
 {
-    current_time++;
+    if(paths_.empty()) return;
     for(auto& [id, path] : this->paths_)
     {
         if(path.empty()) continue;
 
-        int t = std::min(current_time, (int)path.size()-1);
+        robot_time_[id]++;
+
+        int t = std::min(robot_time_[id], (int)path.size()-1);
 
         visualization_msgs::msg::Marker marker;
         marker.header.frame_id = "map";
@@ -100,12 +105,11 @@ void PathsPlan::timer_callback()
         marker.scale.z = 0.5;
 
         marker.color.a = 1.0;
-        marker.color.r = (id * 0.3);
-        marker.color.g = (1.0 - id * 0.2);
-        marker.color.b = (id * 0.5);
+        marker.color.r = std::fmod(id * 0.3, 1.0);
+        marker.color.g = std::fmod(id * 0.5, 1.0);
+        marker.color.b = std::fmod(id * 0.7, 1.0);
 
         marker_pub_->publish(marker);
-        RCLCPP_INFO(this->get_logger(), "timer is running...");
     }
 }
 

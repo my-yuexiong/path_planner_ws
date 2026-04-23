@@ -12,6 +12,7 @@
 #include <map>
 #include <unordered_map>
 #include <tuple>
+#include <cmath>
 
 struct Pose
 {
@@ -70,8 +71,7 @@ private:
     rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr marker_pub_;
     rclcpp::TimerBase::SharedPtr timer_;
 
-    int current_time = 0;
-
+    std::unordered_map<int, int> robot_time_;
     std::unordered_map<int, std::pair<Pose, Pose>> start_goal_list_;
     std::unordered_map<int, std::vector<Pose>> paths_;
 
