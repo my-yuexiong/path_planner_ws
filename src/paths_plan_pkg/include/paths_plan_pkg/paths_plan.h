@@ -2,6 +2,9 @@
 #include "my_interfaces_pkg/msg/grid_map.hpp"
 #include "my_interfaces_pkg/srv/path.hpp"
 #include "rclcpp/rclcpp.hpp"
+#include "nav_msgs/msg/path.hpp"
+#include "geometry_msgs/msg/pose_stamped.hpp"
+#include "visualization_msgs/msg/marker.hpp"
 #include <vector>
 #include <queue>
 #include <set>
@@ -63,6 +66,11 @@ public:
 private:
     rclcpp::Subscription<my_interfaces_pkg::msg::GridMap>::SharedPtr map_sub_;
     rclcpp::Service<my_interfaces_pkg::srv::Path>::SharedPtr path_serve_;
+    std::unordered_map<int, rclcpp::Publisher<nav_msgs::msg::Path>::SharedPtr> path_pubs_;
+    rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr marker_pub_;
+    rclcpp::TimerBase::SharedPtr timer_;
+
+    int current_time = 0;
 
     std::unordered_map<int, std::pair<Pose, Pose>> start_goal_list_;
     std::unordered_map<int, std::vector<Pose>> paths_;
@@ -80,5 +88,6 @@ private:
     void handle_request(const std::shared_ptr<my_interfaces_pkg::srv::Path::Request> request,
         std::shared_ptr<my_interfaces_pkg::srv::Path::Response> response);
     void map_callback(const my_interfaces_pkg::msg::GridMap::SharedPtr msg);
+    void timer_callback();
     std::vector<Pose> plan(const Pose& start, const Pose& goal);
 };

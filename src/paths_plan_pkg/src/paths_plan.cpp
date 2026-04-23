@@ -8,6 +8,9 @@ PathsPlan::PathsPlan():Node("paths_plan")
     this->path_serve_ = this->create_service<my_interfaces_pkg::srv::Path>(
         "/plan_path", std::bind(&PathsPlan::handle_request, this, std::placeholders::_1, std::placeholders::_2)
     );
+
+    this->marker_pub_ = this->create_publisher<visualization_msgs::msg::Marker>("/robot_marker", 10);
+    this->timer_ = this->create_wall_timer(std::chrono::milliseconds(100), std::bind(&PathsPlan::timer_callback, this));
 }
 
 void PathsPlan::map_callback(const my_interfaces_pkg::msg::GridMap::SharedPtr msg)
@@ -49,6 +52,61 @@ void PathsPlan::handle_request(const std::shared_ptr<my_interfaces_pkg::srv::Pat
     }
     response->length = path.size();
     paths_[id] = path;
+
+    if(!path_pubs_.count(id))
+    {
+        path_pubs_[id] = this->create_publisher<nav_msgs::msg::Path>(
+            "/robot_" + std::to_string(id) + "_path", 10
+        );
+    }
+
+    nav_msgs::msg::Path path_msgs;
+    path_msgs.header.frame_id = "map";
+
+    for(auto& p : path)
+    {
+        geometry_msgs::msg::PoseStamped pose;
+        pose.pose.position.x = p.x;
+        pose.pose.position.y = p.y;
+        pose.pose.orientation.w = 1.0;
+        path_msgs.poses.push_back(pose);
+    }
+    path_pubs_[id]->publish(path_msgs);
+}
+
+void PathsPlan::timer_callback()
+{
+    current_time++;
+    for(auto& [id, path] : this->paths_)
+    {
+        if(path.empty()) continue;
+
+        int t = std::min(current_time, (int)path.size()-1);
+
+        visualization_msgs::msg::Marker marker;
+        marker.header.frame_id = "map";
+        marker.header.stamp = this->now();
+        marker.ns = "robots";
+        marker.id = id;
+        marker.type = visualization_msgs::msg::Marker::SPHERE;
+        marker.action = visualization_msgs::msg::Marker::ADD;
+
+        marker.pose.position.x = path[t].x;
+        marker.pose.position.y = path[t].y;
+        marker.pose.position.z = 0;
+
+        marker.scale.x = 0.5;
+        marker.scale.y = 0.5;
+        marker.scale.z = 0.5;
+
+        marker.color.a = 1.0;
+        marker.color.r = (id * 0.3);
+        marker.color.g = (1.0 - id * 0.2);
+        marker.color.b = (id * 0.5);
+
+        marker_pub_->publish(marker);
+        RCLCPP_INFO(this->get_logger(), "timer is running...");
+    }
 }
 
 int PathsPlan::heuristic(const Pose& a, const Pose& b)

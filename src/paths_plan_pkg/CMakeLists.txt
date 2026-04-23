@@ -12,6 +12,9 @@ find_package(ament_cmake REQUIRED)
 # find_package(<dependency> REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(my_interfaces_pkg REQUIRED)
+find_package(nav_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
+find_package(visualization_msgs REQUIRED)
 
 include_directories(include)
 
@@ -25,6 +28,9 @@ ament_target_dependencies(
   paths_plan
   rclcpp
   my_interfaces_pkg
+  nav_msgs
+  geometry_msgs
+  visualization_msgs
 )
 
 if(BUILD_TESTING)
