@@ -1,0 +1,53 @@
+[0.030s] Invoking command in '/home/yx/path_planner_ws/build/map_window_pkg': CMAKE_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/path_planner_ws/install/map_window_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/map_window_pkg -- -j2 -l2
+[0.082s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.248s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.274s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.277s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.283s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.291s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.301s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.335s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.338s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.448s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.481s] -- Found my_interfaces_pkg: 0.0.0 (/home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake)
+[0.507s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.582s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.582s] -- Configured cppcheck include dirs: /home/yx/path_planner_ws/src/map_window_pkg/include
+[0.582s] -- Configured cppcheck exclude dirs and/or files: 
+[0.583s] -- Added test 'lint_cmake' to check CMake code style
+[0.584s] -- Added test 'uncrustify' to check C / C++ code style
+[0.584s] -- Configured uncrustify additional arguments: 
+[0.584s] -- Added test 'xmllint' to check XML markup files
+[0.586s] -- Configuring done
+[0.659s] -- Generating done
+[0.666s] -- Build files have been written to: /home/yx/path_planner_ws/build/map_window_pkg
+[0.735s] [ 14%] [34m[1mAutomatic MOC and UIC for target map_window[0m
+[1.588s] [ 14%] Built target map_window_autogen
+[1.606s] [35m[1mConsolidate compiler generated dependencies of target map_window[0m
+[1.654s] [ 28%] [32mBuilding CXX object CMakeFiles/map_window.dir/map_window_autogen/mocs_compilation.cpp.o[0m
+[1.657s] [ 42%] [32mBuilding CXX object CMakeFiles/map_window.dir/src/main.cpp.o[0m
+[11.196s] [ 57%] [32mBuilding CXX object CMakeFiles/map_window.dir/src/main_window.cpp.o[0m
+[20.024s] [ 71%] [32mBuilding CXX object CMakeFiles/map_window.dir/src/map_widget.cpp.o[0m
+[29.097s] [ 85%] [32m[1mLinking CXX executable map_window[0m
+[30.120s] [100%] Built target map_window
+[30.143s] Invoked command in '/home/yx/path_planner_ws/build/map_window_pkg' returned '0': CMAKE_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/path_planner_ws/install/map_window_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/map_window_pkg -- -j2 -l2
+[30.158s] Invoking command in '/home/yx/path_planner_ws/build/map_window_pkg': CMAKE_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/path_planner_ws/install/map_window_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/map_window_pkg
+[30.168s] -- Install configuration: ""
+[30.170s] -- Installing: /home/yx/path_planner_ws/install/map_window_pkg/lib/map_window_pkg/map_window
+[30.179s] -- Set runtime path of "/home/yx/path_planner_ws/install/map_window_pkg/lib/map_window_pkg/map_window" to ""
+[30.179s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/package_run_dependencies/map_window_pkg
+[30.179s] -- Installing: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/parent_prefix_path/map_window_pkg
+[30.180s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/ament_prefix_path.sh
+[30.180s] -- Installing: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/ament_prefix_path.dsv
+[30.180s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/path.sh
+[30.180s] -- Installing: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/path.dsv
+[30.182s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.bash
+[30.182s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.sh
+[30.182s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.zsh
+[30.182s] -- Installing: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.dsv
+[30.182s] -- Installing: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.dsv
+[30.182s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/packages/map_window_pkg
+[30.184s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/cmake/map_window_pkgConfig.cmake
+[30.184s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/cmake/map_window_pkgConfig-version.cmake
+[30.184s] -- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.xml
+[30.186s] Invoked command in '/home/yx/path_planner_ws/build/map_window_pkg' returned '0': CMAKE_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/path_planner_ws/install/map_window_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/map_window_pkg

@@ -1,0 +1,343 @@
+[0.000000] (-) TimerEvent: {}
+[0.000757] (-) JobUnselected: {'identifier': 'map_generator_pkg'}
+[0.000801] (-) JobUnselected: {'identifier': 'my_interfaces_pkg'}
+[0.000852] (-) JobUnselected: {'identifier': 'path_search_pkg'}
+[0.000895] (map_window_pkg) JobQueued: {'identifier': 'map_window_pkg', 'dependencies': OrderedDict([('map_generator_pkg', '/home/yx/path_planner_ws/install/map_generator_pkg'), ('my_interfaces_pkg', '/home/yx/path_planner_ws/install/my_interfaces_pkg')])}
+[0.000915] (map_window_pkg) JobStarted: {'identifier': 'map_window_pkg'}
+[0.024735] (map_window_pkg) JobProgress: {'identifier': 'map_window_pkg', 'progress': 'cmake'}
+[0.025378] (map_window_pkg) JobProgress: {'identifier': 'map_window_pkg', 'progress': 'build'}
+[0.027004] (map_window_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yx/path_planner_ws/build/map_window_pkg', '--', '-j2', '-l2'], 'cwd': '/home/yx/path_planner_ws/build/map_window_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yx'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg/lib:/home/yx/dev_ws/install/originbot_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yx'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1271'), ('SYSTEMD_EXEC_PID', '1445'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2113'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/yx/dev_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yx'), ('JOURNAL_STREAM', '8:19075'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yx-pc:@/tmp/.ICE-unix/1414,unix/yx-pc:/tmp/.ICE-unix/1414'), ('INVOCATION_ID', '13ba402abb734f6db6f3b632fe8e6b52'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.UDU2N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9f1a5aa265.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yx/path_planner_ws/build/map_window_pkg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/yx/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble')]), 'shell': False}
+[0.101984] (-) TimerEvent: {}
+[0.166164] (map_window_pkg) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target map_window\x1b[0m\n'}
+[0.204960] (-) TimerEvent: {}
+[0.305893] (-) TimerEvent: {}
+[0.407555] (-) TimerEvent: {}
+[0.510105] (-) TimerEvent: {}
+[0.614034] (-) TimerEvent: {}
+[0.715169] (-) TimerEvent: {}
+[0.816321] (-) TimerEvent: {}
+[0.919729] (-) TimerEvent: {}
+[1.020577] (-) TimerEvent: {}
+[1.122352] (-) TimerEvent: {}
+[1.179853] (map_window_pkg) StdoutLine: {'line': b'[ 14%] Built target map_window_autogen\n'}
+[1.210664] (map_window_pkg) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target map_window\x1b[0m\n'}
+[1.223493] (-) TimerEvent: {}
+[1.248775] (map_window_pkg) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/map_window.dir/map_window_autogen/mocs_compilation.cpp.o\x1b[0m\n'}
+[1.249416] (map_window_pkg) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/map_window.dir/src/main.cpp.o\x1b[0m\n'}
+[1.323958] (-) TimerEvent: {}
+[1.427302] (-) TimerEvent: {}
+[1.529893] (-) TimerEvent: {}
+[1.632734] (-) TimerEvent: {}
+[1.735039] (-) TimerEvent: {}
+[1.837033] (-) TimerEvent: {}
+[1.938561] (-) TimerEvent: {}
+[2.044248] (-) TimerEvent: {}
+[2.146140] (-) TimerEvent: {}
+[2.247455] (-) TimerEvent: {}
+[2.348766] (-) TimerEvent: {}
+[2.452995] (-) TimerEvent: {}
+[2.554811] (-) TimerEvent: {}
+[2.657870] (-) TimerEvent: {}
+[2.760797] (-) TimerEvent: {}
+[2.862120] (-) TimerEvent: {}
+[2.966496] (-) TimerEvent: {}
+[3.068008] (-) TimerEvent: {}
+[3.169475] (-) TimerEvent: {}
+[3.274613] (-) TimerEvent: {}
+[3.376446] (-) TimerEvent: {}
+[3.477762] (-) TimerEvent: {}
+[3.579800] (-) TimerEvent: {}
+[3.685688] (-) TimerEvent: {}
+[3.787099] (-) TimerEvent: {}
+[3.889488] (-) TimerEvent: {}
+[3.990680] (-) TimerEvent: {}
+[4.095808] (-) TimerEvent: {}
+[4.198066] (-) TimerEvent: {}
+[4.298859] (-) TimerEvent: {}
+[4.402819] (-) TimerEvent: {}
+[4.505401] (-) TimerEvent: {}
+[4.610900] (-) TimerEvent: {}
+[4.712132] (-) TimerEvent: {}
+[4.812856] (-) TimerEvent: {}
+[4.916967] (-) TimerEvent: {}
+[5.019023] (-) TimerEvent: {}
+[5.121068] (-) TimerEvent: {}
+[5.225040] (-) TimerEvent: {}
+[5.328020] (-) TimerEvent: {}
+[5.429996] (-) TimerEvent: {}
+[5.530965] (-) TimerEvent: {}
+[5.631952] (-) TimerEvent: {}
+[5.734879] (-) TimerEvent: {}
+[5.838886] (-) TimerEvent: {}
+[5.939901] (-) TimerEvent: {}
+[6.045294] (-) TimerEvent: {}
+[6.149714] (-) TimerEvent: {}
+[6.252314] (-) TimerEvent: {}
+[6.354189] (-) TimerEvent: {}
+[6.456117] (-) TimerEvent: {}
+[6.559812] (-) TimerEvent: {}
+[6.661523] (-) TimerEvent: {}
+[6.764647] (-) TimerEvent: {}
+[6.867483] (-) TimerEvent: {}
+[6.969020] (-) TimerEvent: {}
+[7.074092] (-) TimerEvent: {}
+[7.177146] (-) TimerEvent: {}
+[7.277596] (-) TimerEvent: {}
+[7.379666] (-) TimerEvent: {}
+[7.482132] (-) TimerEvent: {}
+[7.586247] (-) TimerEvent: {}
+[7.692991] (-) TimerEvent: {}
+[7.793695] (-) TimerEvent: {}
+[7.894573] (-) TimerEvent: {}
+[7.996849] (-) TimerEvent: {}
+[8.098980] (-) TimerEvent: {}
+[8.199931] (-) TimerEvent: {}
+[8.300686] (-) TimerEvent: {}
+[8.406031] (-) TimerEvent: {}
+[8.507171] (-) TimerEvent: {}
+[8.611377] (-) TimerEvent: {}
+[8.712881] (-) TimerEvent: {}
+[8.817125] (-) TimerEvent: {}
+[8.919570] (-) TimerEvent: {}
+[9.020833] (-) TimerEvent: {}
+[9.121246] (-) TimerEvent: {}
+[9.222944] (-) TimerEvent: {}
+[9.328122] (-) TimerEvent: {}
+[9.428986] (-) TimerEvent: {}
+[9.530793] (-) TimerEvent: {}
+[9.633699] (-) TimerEvent: {}
+[9.734873] (-) TimerEvent: {}
+[9.839581] (-) TimerEvent: {}
+[9.945015] (-) TimerEvent: {}
+[10.049051] (-) TimerEvent: {}
+[10.151602] (-) TimerEvent: {}
+[10.255473] (-) TimerEvent: {}
+[10.357491] (-) TimerEvent: {}
+[10.420654] (map_window_pkg) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/map_window.dir/src/main_window.cpp.o\x1b[0m\n'}
+[10.459673] (-) TimerEvent: {}
+[10.560489] (-) TimerEvent: {}
+[10.662826] (-) TimerEvent: {}
+[10.765962] (-) TimerEvent: {}
+[10.866791] (-) TimerEvent: {}
+[10.968319] (-) TimerEvent: {}
+[11.071442] (-) TimerEvent: {}
+[11.172296] (-) TimerEvent: {}
+[11.274969] (-) TimerEvent: {}
+[11.376019] (-) TimerEvent: {}
+[11.477478] (-) TimerEvent: {}
+[11.578210] (-) TimerEvent: {}
+[11.681450] (-) TimerEvent: {}
+[11.782028] (-) TimerEvent: {}
+[11.884995] (-) TimerEvent: {}
+[11.985987] (-) TimerEvent: {}
+[12.091939] (-) TimerEvent: {}
+[12.195013] (-) TimerEvent: {}
+[12.295623] (-) TimerEvent: {}
+[12.398007] (-) TimerEvent: {}
+[12.498598] (-) TimerEvent: {}
+[12.599173] (-) TimerEvent: {}
+[12.700716] (-) TimerEvent: {}
+[12.801523] (-) TimerEvent: {}
+[12.903613] (-) TimerEvent: {}
+[13.003951] (-) TimerEvent: {}
+[13.105814] (-) TimerEvent: {}
+[13.206605] (-) TimerEvent: {}
+[13.308953] (-) TimerEvent: {}
+[13.409871] (-) TimerEvent: {}
+[13.510696] (-) TimerEvent: {}
+[13.611542] (-) TimerEvent: {}
+[13.712907] (-) TimerEvent: {}
+[13.813504] (-) TimerEvent: {}
+[13.914105] (-) TimerEvent: {}
+[14.015969] (-) TimerEvent: {}
+[14.116849] (-) TimerEvent: {}
+[14.219999] (-) TimerEvent: {}
+[14.320870] (-) TimerEvent: {}
+[14.423043] (-) TimerEvent: {}
+[14.523539] (-) TimerEvent: {}
+[14.625630] (-) TimerEvent: {}
+[14.726064] (-) TimerEvent: {}
+[14.826728] (-) TimerEvent: {}
+[14.929333] (-) TimerEvent: {}
+[15.032282] (-) TimerEvent: {}
+[15.133441] (-) TimerEvent: {}
+[15.235647] (-) TimerEvent: {}
+[15.336677] (-) TimerEvent: {}
+[15.438071] (-) TimerEvent: {}
+[15.538964] (-) TimerEvent: {}
+[15.640010] (-) TimerEvent: {}
+[15.742038] (-) TimerEvent: {}
+[15.843050] (-) TimerEvent: {}
+[15.943926] (-) TimerEvent: {}
+[16.046582] (-) TimerEvent: {}
+[16.146964] (-) TimerEvent: {}
+[16.249665] (-) TimerEvent: {}
+[16.352280] (-) TimerEvent: {}
+[16.452888] (-) TimerEvent: {}
+[16.553583] (-) TimerEvent: {}
+[16.656265] (-) TimerEvent: {}
+[16.757022] (-) TimerEvent: {}
+[16.857664] (-) TimerEvent: {}
+[16.960084] (-) TimerEvent: {}
+[17.060496] (-) TimerEvent: {}
+[17.161816] (-) TimerEvent: {}
+[17.264824] (-) TimerEvent: {}
+[17.365443] (-) TimerEvent: {}
+[17.466256] (-) TimerEvent: {}
+[17.567880] (-) TimerEvent: {}
+[17.669932] (-) TimerEvent: {}
+[17.770873] (-) TimerEvent: {}
+[17.873471] (-) TimerEvent: {}
+[17.975029] (-) TimerEvent: {}
+[18.075466] (-) TimerEvent: {}
+[18.176814] (-) TimerEvent: {}
+[18.278031] (-) TimerEvent: {}
+[18.378758] (-) TimerEvent: {}
+[18.480201] (-) TimerEvent: {}
+[18.581925] (-) TimerEvent: {}
+[18.683775] (-) TimerEvent: {}
+[18.784570] (-) TimerEvent: {}
+[18.886860] (-) TimerEvent: {}
+[18.987853] (-) TimerEvent: {}
+[19.088845] (-) TimerEvent: {}
+[19.190918] (-) TimerEvent: {}
+[19.292671] (-) TimerEvent: {}
+[19.393105] (-) TimerEvent: {}
+[19.494100] (-) TimerEvent: {}
+[19.595219] (-) TimerEvent: {}
+[19.698694] (-) TimerEvent: {}
+[19.730604] (map_window_pkg) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/map_window.dir/src/map_widget.cpp.o\x1b[0m\n'}
+[19.799109] (-) TimerEvent: {}
+[19.899998] (-) TimerEvent: {}
+[20.000734] (-) TimerEvent: {}
+[20.101355] (-) TimerEvent: {}
+[20.202236] (-) TimerEvent: {}
+[20.306789] (-) TimerEvent: {}
+[20.407495] (-) TimerEvent: {}
+[20.508293] (-) TimerEvent: {}
+[20.608820] (-) TimerEvent: {}
+[20.710389] (-) TimerEvent: {}
+[20.811371] (-) TimerEvent: {}
+[20.914177] (-) TimerEvent: {}
+[21.014653] (-) TimerEvent: {}
+[21.116981] (-) TimerEvent: {}
+[21.217833] (-) TimerEvent: {}
+[21.318687] (-) TimerEvent: {}
+[21.419656] (-) TimerEvent: {}
+[21.522331] (-) TimerEvent: {}
+[21.623230] (-) TimerEvent: {}
+[21.724143] (-) TimerEvent: {}
+[21.824977] (-) TimerEvent: {}
+[21.925699] (-) TimerEvent: {}
+[22.026279] (-) TimerEvent: {}
+[22.127195] (-) TimerEvent: {}
+[22.228526] (-) TimerEvent: {}
+[22.329377] (-) TimerEvent: {}
+[22.430377] (-) TimerEvent: {}
+[22.531378] (-) TimerEvent: {}
+[22.631943] (-) TimerEvent: {}
+[22.733191] (-) TimerEvent: {}
+[22.834401] (-) TimerEvent: {}
+[22.935651] (-) TimerEvent: {}
+[23.036069] (-) TimerEvent: {}
+[23.136671] (-) TimerEvent: {}
+[23.237374] (-) TimerEvent: {}
+[23.338590] (-) TimerEvent: {}
+[23.440202] (-) TimerEvent: {}
+[23.540939] (-) TimerEvent: {}
+[23.642371] (-) TimerEvent: {}
+[23.743004] (-) TimerEvent: {}
+[23.843991] (-) TimerEvent: {}
+[23.946939] (-) TimerEvent: {}
+[24.047857] (-) TimerEvent: {}
+[24.149686] (-) TimerEvent: {}
+[24.250169] (-) TimerEvent: {}
+[24.351215] (-) TimerEvent: {}
+[24.452852] (-) TimerEvent: {}
+[24.554960] (-) TimerEvent: {}
+[24.655755] (-) TimerEvent: {}
+[24.756585] (-) TimerEvent: {}
+[24.857470] (-) TimerEvent: {}
+[24.958288] (-) TimerEvent: {}
+[25.058946] (-) TimerEvent: {}
+[25.160323] (-) TimerEvent: {}
+[25.262244] (-) TimerEvent: {}
+[25.363766] (-) TimerEvent: {}
+[25.466640] (-) TimerEvent: {}
+[25.567819] (-) TimerEvent: {}
+[25.668961] (-) TimerEvent: {}
+[25.769788] (-) TimerEvent: {}
+[25.871103] (-) TimerEvent: {}
+[25.972568] (-) TimerEvent: {}
+[26.075512] (-) TimerEvent: {}
+[26.176819] (-) TimerEvent: {}
+[26.277911] (-) TimerEvent: {}
+[26.380593] (-) TimerEvent: {}
+[26.481199] (-) TimerEvent: {}
+[26.583134] (-) TimerEvent: {}
+[26.684344] (-) TimerEvent: {}
+[26.785881] (-) TimerEvent: {}
+[26.887282] (-) TimerEvent: {}
+[26.987952] (-) TimerEvent: {}
+[27.090083] (-) TimerEvent: {}
+[27.192630] (-) TimerEvent: {}
+[27.293405] (-) TimerEvent: {}
+[27.394475] (-) TimerEvent: {}
+[27.494970] (-) TimerEvent: {}
+[27.597234] (-) TimerEvent: {}
+[27.698616] (-) TimerEvent: {}
+[27.800997] (-) TimerEvent: {}
+[27.903765] (-) TimerEvent: {}
+[28.004999] (-) TimerEvent: {}
+[28.106548] (-) TimerEvent: {}
+[28.208721] (-) TimerEvent: {}
+[28.310063] (-) TimerEvent: {}
+[28.410796] (-) TimerEvent: {}
+[28.511977] (-) TimerEvent: {}
+[28.615391] (-) TimerEvent: {}
+[28.717728] (-) TimerEvent: {}
+[28.818281] (-) TimerEvent: {}
+[28.919005] (-) TimerEvent: {}
+[29.020391] (-) TimerEvent: {}
+[29.045918] (map_window_pkg) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/map_window.dir/src/grid_map.cpp.o\x1b[0m\n'}
+[29.121015] (-) TimerEvent: {}
+[29.221872] (-) TimerEvent: {}
+[29.278952] (map_window_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable map_window\x1b[0m\n'}
+[29.322247] (-) TimerEvent: {}
+[29.424272] (-) TimerEvent: {}
+[29.525376] (-) TimerEvent: {}
+[29.627985] (-) TimerEvent: {}
+[29.729004] (-) TimerEvent: {}
+[29.830191] (-) TimerEvent: {}
+[29.930788] (-) TimerEvent: {}
+[30.033042] (-) TimerEvent: {}
+[30.135717] (-) TimerEvent: {}
+[30.237765] (-) TimerEvent: {}
+[30.339880] (-) TimerEvent: {}
+[30.429715] (map_window_pkg) StdoutLine: {'line': b'[100%] Built target map_window\n'}
+[30.441042] (-) TimerEvent: {}
+[30.452260] (map_window_pkg) CommandEnded: {'returncode': 0}
+[30.457937] (map_window_pkg) JobProgress: {'identifier': 'map_window_pkg', 'progress': 'install'}
+[30.475208] (map_window_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yx/path_planner_ws/build/map_window_pkg'], 'cwd': '/home/yx/path_planner_ws/build/map_window_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yx'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg/lib:/home/yx/dev_ws/install/originbot_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yx'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1271'), ('SYSTEMD_EXEC_PID', '1445'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2113'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/yx/dev_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yx'), ('JOURNAL_STREAM', '8:19075'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yx-pc:@/tmp/.ICE-unix/1414,unix/yx-pc:/tmp/.ICE-unix/1414'), ('INVOCATION_ID', '13ba402abb734f6db6f3b632fe8e6b52'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.UDU2N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9f1a5aa265.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yx/path_planner_ws/build/map_window_pkg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/yx/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble')]), 'shell': False}
+[30.492925] (map_window_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[30.493623] (map_window_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/map_window_pkg/lib/map_window_pkg/map_window\n'}
+[30.508421] (map_window_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/map_window_pkg/lib/map_window_pkg/map_window" to ""\n'}
+[30.509065] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/package_run_dependencies/map_window_pkg\n'}
+[30.509471] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/parent_prefix_path/map_window_pkg\n'}
+[30.510188] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/ament_prefix_path.sh\n'}
+[30.510308] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/ament_prefix_path.dsv\n'}
+[30.510352] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/path.sh\n'}
+[30.510392] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/path.dsv\n'}
+[30.510427] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.bash\n'}
+[30.510862] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.sh\n'}
+[30.511003] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.zsh\n'}
+[30.511043] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.dsv\n'}
+[30.511074] (map_window_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.dsv\n'}
+[30.512144] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/packages/map_window_pkg\n'}
+[30.512864] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/cmake/map_window_pkgConfig.cmake\n'}
+[30.512929] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/cmake/map_window_pkgConfig-version.cmake\n'}
+[30.512967] (map_window_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.xml\n'}
+[30.517927] (map_window_pkg) CommandEnded: {'returncode': 0}
+[30.541409] (-) TimerEvent: {}
+[30.546132] (map_window_pkg) JobEnded: {'identifier': 'map_window_pkg', 'rc': 0}
+[30.548032] (-) EventReactorShutdown: {}

@@ -1,0 +1,26 @@
+[0.031s] Invoking command in '/home/yx/path_planner_ws/build/map_generator_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/map_generator_pkg -- -j2 -l2
+[0.114s] [35m[1mConsolidate compiler generated dependencies of target map_generator[0m
+[0.146s] [ 25%] [32mBuilding CXX object CMakeFiles/map_generator.dir/src/grid_map.cpp.o[0m
+[0.395s] [ 50%] [32m[1mLinking CXX executable map_generator[0m
+[0.623s] [100%] Built target map_generator
+[0.642s] Invoked command in '/home/yx/path_planner_ws/build/map_generator_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/map_generator_pkg -- -j2 -l2
+[0.667s] Invoking command in '/home/yx/path_planner_ws/build/map_generator_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/map_generator_pkg
+[0.678s] -- Install configuration: ""
+[0.679s] -- Installing: /home/yx/path_planner_ws/install/map_generator_pkg/lib/map_generator_pkg/map_generator
+[0.683s] -- Set runtime path of "/home/yx/path_planner_ws/install/map_generator_pkg/lib/map_generator_pkg/map_generator" to ""
+[0.683s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/package_run_dependencies/map_generator_pkg
+[0.683s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/parent_prefix_path/map_generator_pkg
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/ament_prefix_path.sh
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/ament_prefix_path.dsv
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/path.sh
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/path.dsv
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.bash
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.sh
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.zsh
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.dsv
+[0.684s] -- Installing: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/package.dsv
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/packages/map_generator_pkg
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/cmake/map_generator_pkgConfig.cmake
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/cmake/map_generator_pkgConfig-version.cmake
+[0.684s] -- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/package.xml
+[0.687s] Invoked command in '/home/yx/path_planner_ws/build/map_generator_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/map_generator_pkg

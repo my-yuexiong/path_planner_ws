@@ -1,0 +1,296 @@
+[0.031s] Invoking command in '/home/yx/path_planner_ws/build/my_interfaces_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake /home/yx/path_planner_ws/src/my_interfaces_pkg -DCMAKE_INSTALL_PREFIX=/home/yx/path_planner_ws/install/my_interfaces_pkg
+[0.281s] -- The C compiler identification is GNU 11.4.0
+[0.438s] -- The CXX compiler identification is GNU 11.4.0
+[0.462s] -- Detecting C compiler ABI info
+[0.590s] -- Detecting C compiler ABI info - done
+[0.596s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.597s] -- Detecting C compile features
+[0.599s] -- Detecting C compile features - done
+[0.604s] -- Detecting CXX compiler ABI info
+[0.799s] -- Detecting CXX compiler ABI info - done
+[0.805s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.805s] -- Detecting CXX compile features
+[0.805s] -- Detecting CXX compile features - done
+[0.857s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.050s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.242s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.256s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.280s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.393s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.496s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.913s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.189s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.462s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.492s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.495s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.541s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.542s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.542s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.542s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.565s] -- Found PythonExtra: .so  
+[2.707s] -- Added test 'lint_cmake' to check CMake code style
+[2.711s] -- Added test 'xmllint' to check XML markup files
+[2.736s] -- Configuring done
+[2.772s] -- Generating done
+[2.781s] -- Build files have been written to: /home/yx/path_planner_ws/build/my_interfaces_pkg
+[2.789s] Invoked command in '/home/yx/path_planner_ws/build/my_interfaces_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake /home/yx/path_planner_ws/src/my_interfaces_pkg -DCMAKE_INSTALL_PREFIX=/home/yx/path_planner_ws/install/my_interfaces_pkg
+[2.792s] Invoking command in '/home/yx/path_planner_ws/build/my_interfaces_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/my_interfaces_pkg -- -j2 -l2
+[2.860s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.877s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.598s] [  4%] Built target my_interfaces_pkg__cpp
+[3.655s] [  6%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[3.794s] [  8%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces_pkg/msg/detail/start_goal__functions.c.o[0m
+[3.988s] [ 10%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces_pkg/msg/detail/grid_map__functions.c.o[0m
+[4.108s] [ 12%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces_pkg/msg/detail/path__functions.c.o[0m
+[4.109s] [ 12%] Built target my_interfaces_pkg__rs
+[4.134s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[4.217s] [ 16%] [32m[1mLinking C shared library libmy_interfaces_pkg__rosidl_generator_c.so[0m
+[4.358s] [ 16%] Built target my_interfaces_pkg__rosidl_generator_c
+[4.432s] [ 16%] Built target ament_cmake_python_copy_my_interfaces_pkg
+[4.450s] [ 18%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.692s] [ 20%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces_pkg/msg/detail/start_goal__type_support.cpp.o[0m
+[5.147s] [ 22%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces_pkg/msg/detail/start_goal__type_support_c.cpp.o[0m
+[5.387s] [ 25%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces_pkg/msg/detail/grid_map__type_support.cpp.o[0m
+[5.819s] [ 27%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces_pkg/msg/detail/grid_map__type_support_c.cpp.o[0m
+[5.964s] [ 29%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces_pkg/msg/detail/path__type_support.cpp.o[0m
+[6.386s] [ 31%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces_pkg/msg/detail/path__type_support_c.cpp.o[0m
+[6.729s] [ 33%] [32m[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_introspection_cpp.so[0m
+[6.967s] [ 33%] Built target my_interfaces_pkg__rosidl_typesupport_introspection_cpp
+[6.977s] [ 35%] [32m[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_fastrtps_c.so[0m
+[6.979s] [ 37%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[7.174s] [ 37%] Built target my_interfaces_pkg__rosidl_typesupport_fastrtps_c
+[7.202s] [ 39%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[7.507s] [ 41%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces_pkg/msg/detail/dds_fastrtps/start_goal__type_support.cpp.o[0m
+[7.685s] [ 43%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces_pkg/msg/start_goal__type_support.cpp.o[0m
+[7.935s] [ 45%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces_pkg/msg/grid_map__type_support.cpp.o[0m
+[8.172s] [ 47%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces_pkg/msg/detail/dds_fastrtps/grid_map__type_support.cpp.o[0m
+[8.277s] [ 50%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces_pkg/msg/path__type_support.cpp.o[0m
+[8.719s] [ 52%] [32m[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_cpp.so[0m
+[8.827s] [ 54%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces_pkg/msg/detail/dds_fastrtps/path__type_support.cpp.o[0m
+[8.843s] [ 54%] Built target my_interfaces_pkg__rosidl_typesupport_cpp
+[8.872s] [ 56%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[9.329s] [ 58%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces_pkg/msg/start_goal__type_support.cpp.o[0m
+[9.406s] [ 60%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces_pkg/msg/grid_map__type_support.cpp.o[0m
+[9.410s] [ 62%] [32m[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.so[0m
+[9.479s] [ 64%] [32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces_pkg/msg/path__type_support.cpp.o[0m
+[9.555s] [ 66%] [32m[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_c.so[0m
+[9.634s] [ 66%] Built target my_interfaces_pkg__rosidl_typesupport_fastrtps_cpp
+[9.655s] [ 68%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[9.689s] [ 68%] Built target my_interfaces_pkg__rosidl_typesupport_c
+[10.077s] running egg_info
+[10.077s] creating my_interfaces_pkg.egg-info
+[10.078s] writing my_interfaces_pkg.egg-info/PKG-INFO
+[10.079s] writing dependency_links to my_interfaces_pkg.egg-info/dependency_links.txt
+[10.079s] writing top-level names to my_interfaces_pkg.egg-info/top_level.txt
+[10.080s] writing manifest file 'my_interfaces_pkg.egg-info/SOURCES.txt'
+[10.089s] reading manifest file 'my_interfaces_pkg.egg-info/SOURCES.txt'
+[10.089s] writing manifest file 'my_interfaces_pkg.egg-info/SOURCES.txt'
+[10.168s] [ 68%] Built target ament_cmake_python_build_my_interfaces_pkg_egg
+[10.187s] [ 70%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces_pkg/msg/detail/start_goal__type_support.c.o[0m
+[10.196s] [ 72%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces_pkg/msg/detail/grid_map__type_support.c.o[0m
+[10.287s] [ 75%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces_pkg/msg/detail/path__type_support.c.o[0m
+[10.356s] [ 77%] [32m[1mLinking C shared library libmy_interfaces_pkg__rosidl_typesupport_introspection_c.so[0m
+[10.400s] [ 77%] Built target my_interfaces_pkg__rosidl_typesupport_introspection_c
+[10.440s] [ 77%] Built target my_interfaces_pkg
+[10.470s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[10.976s] [ 79%] Built target my_interfaces_pkg__py
+[11.017s] [ 81%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/my_interfaces_pkg/msg/_grid_map_s.c.o[0m
+[11.018s] [ 83%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/my_interfaces_pkg/msg/_start_goal_s.c.o[0m
+[11.260s] [ 85%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/my_interfaces_pkg/msg/_path_s.c.o[0m
+[11.401s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/my_interfaces_pkg/libmy_interfaces_pkg__rosidl_generator_py.so[0m
+[11.454s] [ 87%] Built target my_interfaces_pkg__rosidl_generator_py
+[11.486s] [ 89%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[11.513s] [ 91%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[11.642s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[11.705s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[11.708s] [ 95%] Built target my_interfaces_pkg__rosidl_typesupport_introspection_c__pyext
+[11.752s] [ 97%] [32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_c.c.o[0m
+[11.785s] [ 97%] Built target my_interfaces_pkg__rosidl_typesupport_fastrtps_c__pyext
+[11.911s] [100%] [32m[1mLinking C shared library rosidl_generator_py/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[11.973s] [100%] Built target my_interfaces_pkg__rosidl_typesupport_c__pyext
+[11.992s] Invoked command in '/home/yx/path_planner_ws/build/my_interfaces_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/my_interfaces_pkg -- -j2 -l2
+[12.008s] Invoking command in '/home/yx/path_planner_ws/build/my_interfaces_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/my_interfaces_pkg
+[12.019s] -- Install configuration: ""
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/rosidl_interfaces/my_interfaces_pkg
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__functions.h
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__type_support.h
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__struct.h
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__functions.c
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__struct.h
+[12.020s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__struct.h
+[12.021s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__type_support.h
+[12.021s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__functions.c
+[12.024s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__functions.h
+[12.027s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__type_support.h
+[12.027s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__functions.h
+[12.027s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__functions.c
+[12.027s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/path.h
+[12.027s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_generator_c__visibility_control.h
+[12.027s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/start_goal.h
+[12.027s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/grid_map.h
+[12.027s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/library_path.sh
+[12.029s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/library_path.dsv
+[12.029s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_generator_c.so
+[12.031s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_generator_c.so" to ""
+[12.031s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg
+[12.031s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg
+[12.031s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[12.031s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail
+[12.031s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__rosidl_typesupport_fastrtps_c.h
+[12.031s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__rosidl_typesupport_fastrtps_c.h
+[12.031s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__rosidl_typesupport_fastrtps_c.h
+[12.031s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_fastrtps_c.so
+[12.031s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_fastrtps_c.so" to ""
+[12.031s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg
+[12.031s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg
+[12.031s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[12.031s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail
+[12.031s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__type_support.c
+[12.033s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__rosidl_typesupport_introspection_c.h
+[12.033s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__type_support.c
+[12.033s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__type_support.c
+[12.033s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__rosidl_typesupport_introspection_c.h
+[12.033s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__rosidl_typesupport_introspection_c.h
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_introspection_c.so
+[12.034s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_introspection_c.so" to ""
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_c.so
+[12.034s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_c.so" to ""
+[12.034s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg
+[12.034s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_generator_cpp__visibility_control.hpp
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/grid_map.hpp
+[12.034s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__struct.hpp
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__type_support.hpp
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__type_support.hpp
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__struct.hpp
+[12.034s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__traits.hpp
+[12.035s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__traits.hpp
+[12.035s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__traits.hpp
+[12.036s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__builder.hpp
+[12.036s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__struct.hpp
+[12.036s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__type_support.hpp
+[12.037s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__builder.hpp
+[12.037s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__builder.hpp
+[12.037s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/path.hpp
+[12.040s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/start_goal.hpp
+[12.040s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg
+[12.041s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg
+[12.041s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail
+[12.041s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__rosidl_typesupport_fastrtps_cpp.hpp
+[12.041s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__rosidl_typesupport_fastrtps_cpp.hpp
+[12.041s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__rosidl_typesupport_fastrtps_cpp.hpp
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/dds_fastrtps
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.so
+[12.043s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.so" to ""
+[12.043s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg
+[12.043s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg
+[12.043s] -- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__type_support.cpp
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__type_support.cpp
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__type_support.cpp
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__rosidl_typesupport_introspection_cpp.hpp
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__rosidl_typesupport_introspection_cpp.hpp
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__rosidl_typesupport_introspection_cpp.hpp
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_introspection_cpp.so
+[12.043s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_introspection_cpp.so" to ""
+[12.043s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_cpp.so
+[12.044s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_cpp.so" to ""
+[12.044s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/pythonpath.sh
+[12.045s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/pythonpath.dsv
+[12.045s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info
+[12.045s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info/PKG-INFO
+[12.045s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info/SOURCES.txt
+[12.045s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info/dependency_links.txt
+[12.046s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info/top_level.txt
+[12.046s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg
+[12.047s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg
+[12.047s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_start_goal_s.c
+[12.047s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_start_goal.py
+[12.047s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_path.py
+[12.047s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_path_s.c
+[12.047s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/__init__.py
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_grid_map.py
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_grid_map_s.c
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_fastrtps_c.c
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_c.c
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/__init__.py
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_introspection_c.c
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[12.049s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/libmy_interfaces_pkg__rosidl_generator_py.so
+[12.106s] Listing '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg'...
+[12.106s] Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/__init__.py'...
+[12.106s] Listing '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg'...
+[12.106s] Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/__init__.py'...
+[12.106s] Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_grid_map.py'...
+[12.106s] Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_path.py'...
+[12.106s] Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_start_goal.py'...
+[12.109s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[12.110s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[12.110s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[12.110s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[12.111s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[12.111s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[12.111s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_generator_py.so
+[12.113s] -- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_generator_py.so" to ""
+[12.113s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/rust_packages/my_interfaces_pkg
+[12.113s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust
+[12.113s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src
+[12.114s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src/msg
+[12.114s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src/msg/rmw.rs
+[12.114s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src/msg.rs
+[12.114s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src/lib.rs
+[12.114s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/build.rs
+[12.115s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/Cargo.toml
+[12.115s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/StartGoal.idl
+[12.115s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/GridMap.idl
+[12.115s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/Path.idl
+[12.116s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/StartGoal.msg
+[12.116s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/GridMap.msg
+[12.116s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/Path.msg
+[12.116s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/package_run_dependencies/my_interfaces_pkg
+[12.117s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/parent_prefix_path/my_interfaces_pkg
+[12.117s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/ament_prefix_path.sh
+[12.117s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/ament_prefix_path.dsv
+[12.117s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/path.sh
+[12.117s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/path.dsv
+[12.118s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/local_setup.bash
+[12.118s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/local_setup.sh
+[12.119s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/local_setup.zsh
+[12.120s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/local_setup.dsv
+[12.123s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/package.dsv
+[12.125s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/packages/my_interfaces_pkg
+[12.125s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_cExport.cmake
+[12.125s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_cExport-noconfig.cmake
+[12.125s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_typesupport_fastrtps_cExport.cmake
+[12.125s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[12.125s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_introspection_cExport.cmake
+[12.125s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[12.126s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_cExport.cmake
+[12.126s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_cExport-noconfig.cmake
+[12.126s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_cppExport.cmake
+[12.126s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_typesupport_fastrtps_cppExport.cmake
+[12.126s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[12.127s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_introspection_cppExport.cmake
+[12.127s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[12.127s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_cppExport.cmake
+[12.127s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_cppExport-noconfig.cmake
+[12.128s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_pyExport.cmake
+[12.128s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_pyExport-noconfig.cmake
+[12.128s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/rosidl_cmake-extras.cmake
+[12.128s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/ament_cmake_export_include_directories-extras.cmake
+[12.129s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/ament_cmake_export_libraries-extras.cmake
+[12.129s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/ament_cmake_export_targets-extras.cmake
+[12.129s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[12.129s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/ament_cmake_export_dependencies-extras.cmake
+[12.131s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[12.132s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkgConfig.cmake
+[12.132s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkgConfig-version.cmake
+[12.132s] -- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/package.xml
+[12.136s] Invoked command in '/home/yx/path_planner_ws/build/my_interfaces_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/my_interfaces_pkg

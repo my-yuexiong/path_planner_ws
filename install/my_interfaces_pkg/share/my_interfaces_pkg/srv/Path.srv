@@ -1,0 +1,9 @@
+int32 robot_id
+int32 start_x
+int32 start_y
+int32 goal_x
+int32 goal_y
+---
+int32 length
+int32[] x
+int32[] y

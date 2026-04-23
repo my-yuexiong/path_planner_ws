@@ -1,0 +1,4 @@
+/home/yx/path_planner_ws/build/my_interfaces_pkg/rosidl_adapter/my_interfaces_pkg:msg/StartGoal.idl
+/home/yx/path_planner_ws/build/my_interfaces_pkg/rosidl_adapter/my_interfaces_pkg:msg/GridMap.idl
+/home/yx/path_planner_ws/build/my_interfaces_pkg/rosidl_adapter/my_interfaces_pkg:msg/Path.idl
+/home/yx/path_planner_ws/build/my_interfaces_pkg/rosidl_adapter/my_interfaces_pkg:srv/Path.idl

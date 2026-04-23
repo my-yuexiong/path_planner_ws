@@ -1,0 +1,174 @@
+[0.085s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'map_window_pkg']
+[0.085s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['map_window_pkg'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x75fde685d330>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x75fde69d2b00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x75fde69d2b00>>)
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.197s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/yx/path_planner_ws'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_generator_pkg) by extension 'ros'
+[0.210s] DEBUG:colcon.colcon_core.package_identification:Package 'src/map_generator_pkg' with type 'ros.ament_cmake' and name 'map_generator_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/map_window_pkg) by extension 'ros'
+[0.211s] DEBUG:colcon.colcon_core.package_identification:Package 'src/map_window_pkg' with type 'ros.ament_cmake' and name 'map_window_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces_pkg) by extension 'ros'
+[0.212s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_interfaces_pkg' with type 'ros.ament_cmake' and name 'my_interfaces_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_search_pkg) by extension 'ros'
+[0.213s] DEBUG:colcon.colcon_core.package_identification:Package 'src/path_search_pkg' with type 'ros.ament_cmake' and name 'path_search_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.227s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'map_generator_pkg' in 'src/map_generator_pkg'
+[0.228s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'my_interfaces_pkg' in 'src/my_interfaces_pkg'
+[0.228s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'path_search_pkg' in 'src/path_search_pkg'
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.230s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 12 installed packages in /home/yx/dev_ws/install
+[0.231s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 336 installed packages in /opt/ros/humble
+[0.257s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'cmake_target' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'map_window_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.286s] DEBUG:colcon.colcon_core.verb:Building package 'map_window_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yx/path_planner_ws/build/map_window_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yx/path_planner_ws/install/map_window_pkg', 'merge_install': False, 'path': '/home/yx/path_planner_ws/src/map_window_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.286s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.287s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.288s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yx/path_planner_ws/src/map_window_pkg' with build type 'ament_cmake'
+[0.288s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yx/path_planner_ws/src/map_window_pkg'
+[0.290s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.290s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.290s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.318s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yx/path_planner_ws/build/map_window_pkg': AMENT_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble LD_LIBRARY_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/yx/path_planner_ws/build/map_window_pkg -- -j2 -l2
+[30.740s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yx/path_planner_ws/build/map_window_pkg' returned '0': AMENT_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble LD_LIBRARY_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/yx/path_planner_ws/build/map_window_pkg -- -j2 -l2
+[30.763s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yx/path_planner_ws/build/map_window_pkg': AMENT_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble LD_LIBRARY_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/yx/path_planner_ws/build/map_window_pkg
+[30.802s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(map_window_pkg)
+[30.805s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg' for CMake module files
+[30.805s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yx/path_planner_ws/build/map_window_pkg' returned '0': AMENT_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble LD_LIBRARY_PATH=/home/yx/path_planner_ws/install/my_interfaces_pkg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/yx/path_planner_ws/build/map_window_pkg
+[30.806s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg' for CMake config files
+[30.806s] Level 1:colcon.colcon_core.shell:create_environment_hook('map_window_pkg', 'cmake_prefix_path')
+[30.807s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/hook/cmake_prefix_path.ps1'
+[30.807s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/hook/cmake_prefix_path.dsv'
+[30.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/hook/cmake_prefix_path.sh'
+[30.810s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/lib'
+[30.810s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/bin'
+[30.810s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/lib/pkgconfig/map_window_pkg.pc'
+[30.811s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/lib/python3.10/site-packages'
+[30.811s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/bin'
+[30.811s] INFO:colcon.colcon_core.shell:Creating package script '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.ps1'
+[30.813s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.dsv'
+[30.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.sh'
+[30.815s] INFO:colcon.colcon_core.shell:Creating package script '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.bash'
+[30.816s] INFO:colcon.colcon_core.shell:Creating package script '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.zsh'
+[30.819s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yx/path_planner_ws/install/map_window_pkg/share/colcon-core/packages/map_window_pkg)
+[30.823s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(map_window_pkg)
+[30.823s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg' for CMake module files
+[30.824s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg' for CMake config files
+[30.825s] Level 1:colcon.colcon_core.shell:create_environment_hook('map_window_pkg', 'cmake_prefix_path')
+[30.825s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/hook/cmake_prefix_path.ps1'
+[30.826s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/hook/cmake_prefix_path.dsv'
+[30.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/hook/cmake_prefix_path.sh'
+[30.830s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/lib'
+[30.830s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/bin'
+[30.830s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/lib/pkgconfig/map_window_pkg.pc'
+[30.830s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/lib/python3.10/site-packages'
+[30.830s] Level 1:colcon.colcon_core.environment:checking '/home/yx/path_planner_ws/install/map_window_pkg/bin'
+[30.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.ps1'
+[30.831s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.dsv'
+[30.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.sh'
+[30.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.bash'
+[30.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.zsh'
+[30.833s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yx/path_planner_ws/install/map_window_pkg/share/colcon-core/packages/map_window_pkg)
+[30.833s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[30.834s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[30.834s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[30.834s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[30.843s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[30.843s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[30.843s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[30.876s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[30.876s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yx/path_planner_ws/install/local_setup.ps1'
+[30.877s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/yx/path_planner_ws/install/_local_setup_util_ps1.py'
+[30.880s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yx/path_planner_ws/install/setup.ps1'
+[30.883s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yx/path_planner_ws/install/local_setup.sh'
+[30.883s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/yx/path_planner_ws/install/_local_setup_util_sh.py'
+[30.884s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yx/path_planner_ws/install/setup.sh'
+[30.887s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yx/path_planner_ws/install/local_setup.bash'
+[30.887s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yx/path_planner_ws/install/setup.bash'
+[30.893s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yx/path_planner_ws/install/local_setup.zsh'
+[30.894s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yx/path_planner_ws/install/setup.zsh'

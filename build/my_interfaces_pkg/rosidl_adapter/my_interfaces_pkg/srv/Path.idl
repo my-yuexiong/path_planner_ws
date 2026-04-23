@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from my_interfaces_pkg/srv/Path.srv
+// generated code does not contain a copyright notice
+
+
+module my_interfaces_pkg {
+  module srv {
+    struct Path_Request {
+      int32 robot_id;
+
+      int32 start_x;
+
+      int32 start_y;
+
+      int32 goal_x;
+
+      int32 goal_y;
+    };
+    struct Path_Response {
+      int32 length;
+
+      sequence<int32> x;
+
+      sequence<int32> y;
+    };
+  };
+};

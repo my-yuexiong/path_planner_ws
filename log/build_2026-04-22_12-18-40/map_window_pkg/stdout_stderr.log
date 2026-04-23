@@ -1,0 +1,27 @@
+[ 14%] [34m[1mAutomatic MOC and UIC for target map_window[0m
+[ 14%] Built target map_window_autogen
+[35m[1mConsolidate compiler generated dependencies of target map_window[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/map_window.dir/src/main.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/map_window.dir/map_window_autogen/mocs_compilation.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/map_window.dir/src/main_window.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/map_window.dir/src/map_widget.cpp.o[0m
+[ 85%] [32m[1mLinking CXX executable map_window[0m
+[100%] Built target map_window
+-- Install configuration: ""
+-- Installing: /home/yx/path_planner_ws/install/map_window_pkg/lib/map_window_pkg/map_window
+-- Set runtime path of "/home/yx/path_planner_ws/install/map_window_pkg/lib/map_window_pkg/map_window" to ""
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/package_run_dependencies/map_window_pkg
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/parent_prefix_path/map_window_pkg
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/ament_prefix_path.sh
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/path.sh
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/environment/path.dsv
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.bash
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.sh
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.zsh
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/local_setup.dsv
+-- Installing: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.dsv
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/ament_index/resource_index/packages/map_window_pkg
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/cmake/map_window_pkgConfig.cmake
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/cmake/map_window_pkgConfig-version.cmake
+-- Up-to-date: /home/yx/path_planner_ws/install/map_window_pkg/share/map_window_pkg/package.xml

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "my_interfaces_pkg__rs",
+		"source" : "/home/yx/path_planner_ws/build/my_interfaces_pkg/my_interfaces_pkg__rs"
+	}
+}

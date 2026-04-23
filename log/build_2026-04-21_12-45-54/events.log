@@ -1,0 +1,424 @@
+[0.000000] (-) TimerEvent: {}
+[0.000171] (-) JobUnselected: {'identifier': 'map_generator_pkg'}
+[0.000850] (my_interfaces_pkg) JobQueued: {'identifier': 'my_interfaces_pkg', 'dependencies': OrderedDict()}
+[0.000927] (my_interfaces_pkg) JobStarted: {'identifier': 'my_interfaces_pkg'}
+[0.030696] (my_interfaces_pkg) JobProgress: {'identifier': 'my_interfaces_pkg', 'progress': 'cmake'}
+[0.031732] (my_interfaces_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/yx/path_planner_ws/src/my_interfaces_pkg', '-DCMAKE_INSTALL_PREFIX=/home/yx/path_planner_ws/install/my_interfaces_pkg'], 'cwd': '/home/yx/path_planner_ws/build/my_interfaces_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yx'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/yx/dev_ws/install/originbot_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yx'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/yx/path_planner_ws/src'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1321'), ('SYSTEMD_EXEC_PID', '1492'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6689'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/yx/dev_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yx'), ('JOURNAL_STREAM', '8:20210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yx-pc:@/tmp/.ICE-unix/1459,unix/yx-pc:/tmp/.ICE-unix/1459'), ('INVOCATION_ID', 'cad8b4e565034a5292138a16a7047099'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.EL68N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9f1a5aa265.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yx/path_planner_ws/build/my_interfaces_pkg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yx/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/yx/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble')]), 'shell': False}
+[0.099672] (-) TimerEvent: {}
+[0.200202] (-) TimerEvent: {}
+[0.281922] (my_interfaces_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.300634] (-) TimerEvent: {}
+[0.403899] (-) TimerEvent: {}
+[0.438392] (my_interfaces_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.462677] (my_interfaces_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.504221] (-) TimerEvent: {}
+[0.590245] (my_interfaces_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.597263] (my_interfaces_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.598153] (my_interfaces_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.600195] (my_interfaces_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.604767] (-) TimerEvent: {}
+[0.604886] (my_interfaces_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.705379] (-) TimerEvent: {}
+[0.799539] (my_interfaces_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.805601] (-) TimerEvent: {}
+[0.805857] (my_interfaces_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.805975] (my_interfaces_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.806008] (my_interfaces_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.858068] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.907654] (-) TimerEvent: {}
+[1.008437] (-) TimerEvent: {}
+[1.051294] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.108573] (-) TimerEvent: {}
+[1.209018] (-) TimerEvent: {}
+[1.243165] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.257002] (my_interfaces_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.281016] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.309467] (-) TimerEvent: {}
+[1.394196] (my_interfaces_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.410113] (-) TimerEvent: {}
+[1.496754] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.510625] (-) TimerEvent: {}
+[1.611546] (-) TimerEvent: {}
+[1.715129] (-) TimerEvent: {}
+[1.816335] (-) TimerEvent: {}
+[1.913385] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.916795] (-) TimerEvent: {}
+[2.017467] (-) TimerEvent: {}
+[2.119816] (-) TimerEvent: {}
+[2.189914] (my_interfaces_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.220396] (-) TimerEvent: {}
+[2.324752] (-) TimerEvent: {}
+[2.425441] (-) TimerEvent: {}
+[2.462755] (my_interfaces_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.492881] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.495711] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.525639] (-) TimerEvent: {}
+[2.542099] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.542486] (my_interfaces_pkg) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.542569] (my_interfaces_pkg) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.542604] (my_interfaces_pkg) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.565842] (my_interfaces_pkg) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.626246] (-) TimerEvent: {}
+[2.707236] (my_interfaces_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.711341] (my_interfaces_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.726827] (-) TimerEvent: {}
+[2.736635] (my_interfaces_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.772838] (my_interfaces_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[2.781726] (my_interfaces_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/yx/path_planner_ws/build/my_interfaces_pkg\n'}
+[2.789828] (my_interfaces_pkg) CommandEnded: {'returncode': 0}
+[2.791026] (my_interfaces_pkg) JobProgress: {'identifier': 'my_interfaces_pkg', 'progress': 'build'}
+[2.792871] (my_interfaces_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yx/path_planner_ws/build/my_interfaces_pkg', '--', '-j2', '-l2'], 'cwd': '/home/yx/path_planner_ws/build/my_interfaces_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yx'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/yx/dev_ws/install/originbot_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yx'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/yx/path_planner_ws/src'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1321'), ('SYSTEMD_EXEC_PID', '1492'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6689'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/yx/dev_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yx'), ('JOURNAL_STREAM', '8:20210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yx-pc:@/tmp/.ICE-unix/1459,unix/yx-pc:/tmp/.ICE-unix/1459'), ('INVOCATION_ID', 'cad8b4e565034a5292138a16a7047099'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.EL68N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9f1a5aa265.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yx/path_planner_ws/build/my_interfaces_pkg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yx/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/yx/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble')]), 'shell': False}
+[2.827443] (-) TimerEvent: {}
+[2.860864] (my_interfaces_pkg) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.877405] (my_interfaces_pkg) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.927897] (-) TimerEvent: {}
+[3.030377] (-) TimerEvent: {}
+[3.131521] (-) TimerEvent: {}
+[3.234941] (-) TimerEvent: {}
+[3.336483] (-) TimerEvent: {}
+[3.437645] (-) TimerEvent: {}
+[3.540787] (-) TimerEvent: {}
+[3.599058] (my_interfaces_pkg) StdoutLine: {'line': b'[  4%] Built target my_interfaces_pkg__cpp\n'}
+[3.641897] (-) TimerEvent: {}
+[3.655641] (my_interfaces_pkg) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[3.742726] (-) TimerEvent: {}
+[3.794364] (my_interfaces_pkg) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces_pkg/msg/detail/start_goal__functions.c.o\x1b[0m\n'}
+[3.842922] (-) TimerEvent: {}
+[3.947830] (-) TimerEvent: {}
+[3.989145] (my_interfaces_pkg) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces_pkg/msg/detail/grid_map__functions.c.o\x1b[0m\n'}
+[4.051844] (-) TimerEvent: {}
+[4.108941] (my_interfaces_pkg) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces_pkg/msg/detail/path__functions.c.o\x1b[0m\n'}
+[4.109412] (my_interfaces_pkg) StdoutLine: {'line': b'[ 12%] Built target my_interfaces_pkg__rs\n'}
+[4.131918] (my_interfaces_pkg) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[4.152728] (-) TimerEvent: {}
+[4.217613] (my_interfaces_pkg) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library libmy_interfaces_pkg__rosidl_generator_c.so\x1b[0m\n'}
+[4.254555] (-) TimerEvent: {}
+[4.358814] (my_interfaces_pkg) StdoutLine: {'line': b'[ 16%] Built target my_interfaces_pkg__rosidl_generator_c\n'}
+[4.359078] (-) TimerEvent: {}
+[4.432454] (my_interfaces_pkg) StdoutLine: {'line': b'[ 16%] Built target ament_cmake_python_copy_my_interfaces_pkg\n'}
+[4.450657] (my_interfaces_pkg) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.459315] (-) TimerEvent: {}
+[4.561439] (-) TimerEvent: {}
+[4.663154] (-) TimerEvent: {}
+[4.692367] (my_interfaces_pkg) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces_pkg/msg/detail/start_goal__type_support.cpp.o\x1b[0m\n'}
+[4.766077] (-) TimerEvent: {}
+[4.866887] (-) TimerEvent: {}
+[4.970643] (-) TimerEvent: {}
+[5.071498] (-) TimerEvent: {}
+[5.147947] (my_interfaces_pkg) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces_pkg/msg/detail/start_goal__type_support_c.cpp.o\x1b[0m\n'}
+[5.171996] (-) TimerEvent: {}
+[5.274499] (-) TimerEvent: {}
+[5.375617] (-) TimerEvent: {}
+[5.387771] (my_interfaces_pkg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces_pkg/msg/detail/grid_map__type_support.cpp.o\x1b[0m\n'}
+[5.478440] (-) TimerEvent: {}
+[5.579029] (-) TimerEvent: {}
+[5.681036] (-) TimerEvent: {}
+[5.781465] (-) TimerEvent: {}
+[5.819757] (my_interfaces_pkg) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces_pkg/msg/detail/grid_map__type_support_c.cpp.o\x1b[0m\n'}
+[5.881557] (-) TimerEvent: {}
+[5.964930] (my_interfaces_pkg) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces_pkg/msg/detail/path__type_support.cpp.o\x1b[0m\n'}
+[5.983654] (-) TimerEvent: {}
+[6.084095] (-) TimerEvent: {}
+[6.184901] (-) TimerEvent: {}
+[6.287331] (-) TimerEvent: {}
+[6.386463] (my_interfaces_pkg) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces_pkg/msg/detail/path__type_support_c.cpp.o\x1b[0m\n'}
+[6.387522] (-) TimerEvent: {}
+[6.489836] (-) TimerEvent: {}
+[6.591018] (-) TimerEvent: {}
+[6.695606] (-) TimerEvent: {}
+[6.729461] (my_interfaces_pkg) StdoutLine: {'line': b'[ 33%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[6.797335] (-) TimerEvent: {}
+[6.898906] (-) TimerEvent: {}
+[6.967857] (my_interfaces_pkg) StdoutLine: {'line': b'[ 33%] Built target my_interfaces_pkg__rosidl_typesupport_introspection_cpp\n'}
+[6.978122] (my_interfaces_pkg) StdoutLine: {'line': b'[ 35%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[6.980228] (my_interfaces_pkg) StdoutLine: {'line': b'[ 37%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.999524] (-) TimerEvent: {}
+[7.101362] (-) TimerEvent: {}
+[7.174630] (my_interfaces_pkg) StdoutLine: {'line': b'[ 37%] Built target my_interfaces_pkg__rosidl_typesupport_fastrtps_c\n'}
+[7.202682] (my_interfaces_pkg) StdoutLine: {'line': b'[ 39%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.202923] (-) TimerEvent: {}
+[7.310003] (-) TimerEvent: {}
+[7.411361] (-) TimerEvent: {}
+[7.507934] (my_interfaces_pkg) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces_pkg/msg/detail/dds_fastrtps/start_goal__type_support.cpp.o\x1b[0m\n'}
+[7.511770] (-) TimerEvent: {}
+[7.613020] (-) TimerEvent: {}
+[7.685634] (my_interfaces_pkg) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces_pkg/msg/start_goal__type_support.cpp.o\x1b[0m\n'}
+[7.715022] (-) TimerEvent: {}
+[7.816301] (-) TimerEvent: {}
+[7.921152] (-) TimerEvent: {}
+[7.936248] (my_interfaces_pkg) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces_pkg/msg/grid_map__type_support.cpp.o\x1b[0m\n'}
+[8.022616] (-) TimerEvent: {}
+[8.125653] (-) TimerEvent: {}
+[8.172329] (my_interfaces_pkg) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces_pkg/msg/detail/dds_fastrtps/grid_map__type_support.cpp.o\x1b[0m\n'}
+[8.227091] (-) TimerEvent: {}
+[8.277700] (my_interfaces_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces_pkg/msg/path__type_support.cpp.o\x1b[0m\n'}
+[8.327701] (-) TimerEvent: {}
+[8.429499] (-) TimerEvent: {}
+[8.532309] (-) TimerEvent: {}
+[8.635148] (-) TimerEvent: {}
+[8.719966] (my_interfaces_pkg) StdoutLine: {'line': b'[ 52%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[8.735781] (-) TimerEvent: {}
+[8.828000] (my_interfaces_pkg) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces_pkg/msg/detail/dds_fastrtps/path__type_support.cpp.o\x1b[0m\n'}
+[8.837454] (-) TimerEvent: {}
+[8.843278] (my_interfaces_pkg) StdoutLine: {'line': b'[ 54%] Built target my_interfaces_pkg__rosidl_typesupport_cpp\n'}
+[8.872248] (my_interfaces_pkg) StdoutLine: {'line': b'[ 56%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[8.942949] (-) TimerEvent: {}
+[9.045122] (-) TimerEvent: {}
+[9.147439] (-) TimerEvent: {}
+[9.248865] (-) TimerEvent: {}
+[9.329704] (my_interfaces_pkg) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces_pkg/msg/start_goal__type_support.cpp.o\x1b[0m\n'}
+[9.351266] (-) TimerEvent: {}
+[9.406679] (my_interfaces_pkg) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces_pkg/msg/grid_map__type_support.cpp.o\x1b[0m\n'}
+[9.410517] (my_interfaces_pkg) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[9.451521] (-) TimerEvent: {}
+[9.479308] (my_interfaces_pkg) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces_pkg/msg/path__type_support.cpp.o\x1b[0m\n'}
+[9.553632] (-) TimerEvent: {}
+[9.555627] (my_interfaces_pkg) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces_pkg__rosidl_typesupport_c.so\x1b[0m\n'}
+[9.634672] (my_interfaces_pkg) StdoutLine: {'line': b'[ 66%] Built target my_interfaces_pkg__rosidl_typesupport_fastrtps_cpp\n'}
+[9.654688] (-) TimerEvent: {}
+[9.655763] (my_interfaces_pkg) StdoutLine: {'line': b'[ 68%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[9.689415] (my_interfaces_pkg) StdoutLine: {'line': b'[ 68%] Built target my_interfaces_pkg__rosidl_typesupport_c\n'}
+[9.755309] (-) TimerEvent: {}
+[9.859728] (-) TimerEvent: {}
+[9.960513] (-) TimerEvent: {}
+[10.064106] (-) TimerEvent: {}
+[10.077424] (my_interfaces_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[10.078250] (my_interfaces_pkg) StdoutLine: {'line': b'creating my_interfaces_pkg.egg-info\n'}
+[10.079181] (my_interfaces_pkg) StdoutLine: {'line': b'writing my_interfaces_pkg.egg-info/PKG-INFO\n'}
+[10.080034] (my_interfaces_pkg) StdoutLine: {'line': b'writing dependency_links to my_interfaces_pkg.egg-info/dependency_links.txt\n'}
+[10.080204] (my_interfaces_pkg) StdoutLine: {'line': b'writing top-level names to my_interfaces_pkg.egg-info/top_level.txt\n'}
+[10.080720] (my_interfaces_pkg) StdoutLine: {'line': b"writing manifest file 'my_interfaces_pkg.egg-info/SOURCES.txt'\n"}
+[10.090305] (my_interfaces_pkg) StdoutLine: {'line': b"reading manifest file 'my_interfaces_pkg.egg-info/SOURCES.txt'\n"}
+[10.090377] (my_interfaces_pkg) StdoutLine: {'line': b"writing manifest file 'my_interfaces_pkg.egg-info/SOURCES.txt'\n"}
+[10.164909] (-) TimerEvent: {}
+[10.168533] (my_interfaces_pkg) StdoutLine: {'line': b'[ 68%] Built target ament_cmake_python_build_my_interfaces_pkg_egg\n'}
+[10.187448] (my_interfaces_pkg) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces_pkg/msg/detail/start_goal__type_support.c.o\x1b[0m\n'}
+[10.196930] (my_interfaces_pkg) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces_pkg/msg/detail/grid_map__type_support.c.o\x1b[0m\n'}
+[10.266813] (-) TimerEvent: {}
+[10.288202] (my_interfaces_pkg) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces_pkg/msg/detail/path__type_support.c.o\x1b[0m\n'}
+[10.356227] (my_interfaces_pkg) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking C shared library libmy_interfaces_pkg__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[10.367441] (-) TimerEvent: {}
+[10.401006] (my_interfaces_pkg) StdoutLine: {'line': b'[ 77%] Built target my_interfaces_pkg__rosidl_typesupport_introspection_c\n'}
+[10.441258] (my_interfaces_pkg) StdoutLine: {'line': b'[ 77%] Built target my_interfaces_pkg\n'}
+[10.467829] (-) TimerEvent: {}
+[10.470892] (my_interfaces_pkg) StdoutLine: {'line': b'[ 79%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[10.568210] (-) TimerEvent: {}
+[10.669113] (-) TimerEvent: {}
+[10.771038] (-) TimerEvent: {}
+[10.871651] (-) TimerEvent: {}
+[10.972610] (-) TimerEvent: {}
+[10.976863] (my_interfaces_pkg) StdoutLine: {'line': b'[ 79%] Built target my_interfaces_pkg__py\n'}
+[11.018003] (my_interfaces_pkg) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/my_interfaces_pkg/msg/_grid_map_s.c.o\x1b[0m\n'}
+[11.019246] (my_interfaces_pkg) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/my_interfaces_pkg/msg/_start_goal_s.c.o\x1b[0m\n'}
+[11.077321] (-) TimerEvent: {}
+[11.181712] (-) TimerEvent: {}
+[11.260374] (my_interfaces_pkg) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/my_interfaces_pkg/msg/_path_s.c.o\x1b[0m\n'}
+[11.286958] (-) TimerEvent: {}
+[11.389676] (-) TimerEvent: {}
+[11.401674] (my_interfaces_pkg) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_interfaces_pkg/libmy_interfaces_pkg__rosidl_generator_py.so\x1b[0m\n'}
+[11.454566] (my_interfaces_pkg) StdoutLine: {'line': b'[ 87%] Built target my_interfaces_pkg__rosidl_generator_py\n'}
+[11.486663] (my_interfaces_pkg) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[11.490580] (-) TimerEvent: {}
+[11.514042] (my_interfaces_pkg) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[11.592192] (-) TimerEvent: {}
+[11.639862] (my_interfaces_pkg) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[11.692647] (-) TimerEvent: {}
+[11.705440] (my_interfaces_pkg) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[11.709329] (my_interfaces_pkg) StdoutLine: {'line': b'[ 95%] Built target my_interfaces_pkg__rosidl_typesupport_introspection_c__pyext\n'}
+[11.752651] (my_interfaces_pkg) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/my_interfaces_pkg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[11.786065] (my_interfaces_pkg) StdoutLine: {'line': b'[ 97%] Built target my_interfaces_pkg__rosidl_typesupport_fastrtps_c__pyext\n'}
+[11.793323] (-) TimerEvent: {}
+[11.895062] (-) TimerEvent: {}
+[11.912039] (my_interfaces_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[11.973674] (my_interfaces_pkg) StdoutLine: {'line': b'[100%] Built target my_interfaces_pkg__rosidl_typesupport_c__pyext\n'}
+[11.992583] (my_interfaces_pkg) CommandEnded: {'returncode': 0}
+[11.994865] (my_interfaces_pkg) JobProgress: {'identifier': 'my_interfaces_pkg', 'progress': 'install'}
+[11.995840] (-) TimerEvent: {}
+[12.008786] (my_interfaces_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yx/path_planner_ws/build/my_interfaces_pkg'], 'cwd': '/home/yx/path_planner_ws/build/my_interfaces_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yx'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/yx/dev_ws/install/originbot_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yx'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/yx/path_planner_ws/src'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1321'), ('SYSTEMD_EXEC_PID', '1492'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6689'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/yx/dev_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yx'), ('JOURNAL_STREAM', '8:20210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yx-pc:@/tmp/.ICE-unix/1459,unix/yx-pc:/tmp/.ICE-unix/1459'), ('INVOCATION_ID', 'cad8b4e565034a5292138a16a7047099'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.EL68N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9f1a5aa265.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yx/path_planner_ws/build/my_interfaces_pkg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yx/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/yx/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble')]), 'shell': False}
+[12.019727] (my_interfaces_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.020309] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/rosidl_interfaces/my_interfaces_pkg\n'}
+[12.021076] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg\n'}
+[12.021177] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg\n'}
+[12.021212] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail\n'}
+[12.021242] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__functions.h\n'}
+[12.021270] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__type_support.h\n'}
+[12.021297] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__struct.h\n'}
+[12.021321] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__functions.c\n'}
+[12.021374] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__struct.h\n'}
+[12.021404] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__struct.h\n'}
+[12.021480] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__type_support.h\n'}
+[12.021708] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__functions.c\n'}
+[12.024522] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__functions.h\n'}
+[12.027845] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__type_support.h\n'}
+[12.028068] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__functions.h\n'}
+[12.028114] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__functions.c\n'}
+[12.028141] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/path.h\n'}
+[12.028171] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.028196] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/start_goal.h\n'}
+[12.028221] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/grid_map.h\n'}
+[12.028246] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/library_path.sh\n'}
+[12.029505] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/library_path.dsv\n'}
+[12.029634] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_generator_c.so\n'}
+[12.031591] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_generator_c.so" to ""\n'}
+[12.031797] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg\n'}
+[12.031841] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg\n'}
+[12.031941] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.031975] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail\n'}
+[12.032002] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__rosidl_typesupport_fastrtps_c.h\n'}
+[12.032027] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__rosidl_typesupport_fastrtps_c.h\n'}
+[12.032052] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__rosidl_typesupport_fastrtps_c.h\n'}
+[12.032078] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_fastrtps_c.so\n'}
+[12.032103] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.032128] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg\n'}
+[12.032152] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg\n'}
+[12.032176] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.032226] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail\n'}
+[12.032331] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__type_support.c\n'}
+[12.032367] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__rosidl_typesupport_introspection_c.h\n'}
+[12.034006] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__type_support.c\n'}
+[12.034130] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__type_support.c\n'}
+[12.034166] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__rosidl_typesupport_introspection_c.h\n'}
+[12.034276] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__rosidl_typesupport_introspection_c.h\n'}
+[12.034464] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_introspection_c.so\n'}
+[12.034512] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.034544] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_c.so\n'}
+[12.034572] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_c.so" to ""\n'}
+[12.034599] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg\n'}
+[12.034625] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg\n'}
+[12.034650] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.034675] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/grid_map.hpp\n'}
+[12.034758] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail\n'}
+[12.034793] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__struct.hpp\n'}
+[12.034823] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__type_support.hpp\n'}
+[12.034933] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__type_support.hpp\n'}
+[12.034965] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__struct.hpp\n'}
+[12.035069] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__traits.hpp\n'}
+[12.035798] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__traits.hpp\n'}
+[12.035985] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__traits.hpp\n'}
+[12.036652] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__builder.hpp\n'}
+[12.036807] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__struct.hpp\n'}
+[12.036993] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__type_support.hpp\n'}
+[12.037529] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__builder.hpp\n'}
+[12.037668] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__builder.hpp\n'}
+[12.037808] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/path.hpp\n'}
+[12.041199] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/start_goal.hpp\n'}
+[12.041271] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg\n'}
+[12.041350] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg\n'}
+[12.041978] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail\n'}
+[12.042028] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.042059] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.042139] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.042205] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/dds_fastrtps\n'}
+[12.043697] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.043741] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.043769] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[12.043795] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg\n'}
+[12.043822] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg\n'}
+[12.043847] (my_interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail\n'}
+[12.043872] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__type_support.cpp\n'}
+[12.043903] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__type_support.cpp\n'}
+[12.043927] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__type_support.cpp\n'}
+[12.043952] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/path__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.043978] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/grid_map__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.044003] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/include/my_interfaces_pkg/my_interfaces_pkg/msg/detail/start_goal__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.044028] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_introspection_cpp.so\n'}
+[12.044287] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[12.044405] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_cpp.so\n'}
+[12.044718] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_typesupport_cpp.so" to ""\n'}
+[12.045285] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/pythonpath.sh\n'}
+[12.045343] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/pythonpath.dsv\n'}
+[12.045453] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info\n'}
+[12.045488] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[12.046357] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[12.046398] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[12.046428] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[12.047356] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg\n'}
+[12.047491] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg\n'}
+[12.047610] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_start_goal_s.c\n'}
+[12.047744] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_start_goal.py\n'}
+[12.047893] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_path.py\n'}
+[12.048050] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_path_s.c\n'}
+[12.048216] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/__init__.py\n'}
+[12.049444] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_grid_map.py\n'}
+[12.049504] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_grid_map_s.c\n'}
+[12.049536] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.049621] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_c.c\n'}
+[12.049657] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.049709] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.049819] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/__init__.py\n'}
+[12.049920] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/_my_interfaces_pkg_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.050078] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.050265] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/libmy_interfaces_pkg__rosidl_generator_py.so\n'}
+[12.096378] (-) TimerEvent: {}
+[12.106539] (my_interfaces_pkg) StdoutLine: {'line': b"Listing '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg'...\n"}
+[12.106666] (my_interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/__init__.py'...\n"}
+[12.106704] (my_interfaces_pkg) StdoutLine: {'line': b"Listing '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg'...\n"}
+[12.106733] (my_interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/__init__.py'...\n"}
+[12.106760] (my_interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_grid_map.py'...\n"}
+[12.106801] (my_interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_path.py'...\n"}
+[12.106848] (my_interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/msg/_start_goal.py'...\n"}
+[12.109856] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.110410] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[12.110871] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.111305] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[12.111663] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.112128] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages/my_interfaces_pkg/my_interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[12.112209] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_generator_py.so\n'}
+[12.113726] (my_interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/my_interfaces_pkg/lib/libmy_interfaces_pkg__rosidl_generator_py.so" to ""\n'}
+[12.114059] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/rust_packages/my_interfaces_pkg\n'}
+[12.114215] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust\n'}
+[12.114280] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src\n'}
+[12.114476] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src/msg\n'}
+[12.114538] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src/msg/rmw.rs\n'}
+[12.114975] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src/msg.rs\n'}
+[12.115056] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/src/lib.rs\n'}
+[12.115233] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/build.rs\n'}
+[12.115407] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/rust/Cargo.toml\n'}
+[12.115655] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/StartGoal.idl\n'}
+[12.116093] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/GridMap.idl\n'}
+[12.116172] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/Path.idl\n'}
+[12.116493] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/StartGoal.msg\n'}
+[12.116716] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/GridMap.msg\n'}
+[12.117122] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/msg/Path.msg\n'}
+[12.117204] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/package_run_dependencies/my_interfaces_pkg\n'}
+[12.117535] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/parent_prefix_path/my_interfaces_pkg\n'}
+[12.117757] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/ament_prefix_path.sh\n'}
+[12.118086] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/ament_prefix_path.dsv\n'}
+[12.118161] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/path.sh\n'}
+[12.118363] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/environment/path.dsv\n'}
+[12.118950] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/local_setup.bash\n'}
+[12.119037] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/local_setup.sh\n'}
+[12.119584] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/local_setup.zsh\n'}
+[12.120379] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/local_setup.dsv\n'}
+[12.123208] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/package.dsv\n'}
+[12.125295] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/ament_index/resource_index/packages/my_interfaces_pkg\n'}
+[12.125791] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_cExport.cmake\n'}
+[12.125841] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_cExport-noconfig.cmake\n'}
+[12.125875] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[12.126058] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[12.126220] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_introspection_cExport.cmake\n'}
+[12.126339] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[12.126689] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_cExport.cmake\n'}
+[12.126881] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[12.127038] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_cppExport.cmake\n'}
+[12.127210] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[12.127391] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[12.127562] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[12.127733] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[12.127972] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_cppExport.cmake\n'}
+[12.128141] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkg__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[12.128806] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_pyExport.cmake\n'}
+[12.128879] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/export_my_interfaces_pkg__rosidl_generator_pyExport-noconfig.cmake\n'}
+[12.128988] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/rosidl_cmake-extras.cmake\n'}
+[12.129031] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.129915] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[12.130143] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[12.130203] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[12.130240] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.132311] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[12.132428] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkgConfig.cmake\n'}
+[12.132480] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/cmake/my_interfaces_pkgConfig-version.cmake\n'}
+[12.133244] (my_interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/my_interfaces_pkg/share/my_interfaces_pkg/package.xml\n'}
+[12.136426] (my_interfaces_pkg) CommandEnded: {'returncode': 0}
+[12.175158] (my_interfaces_pkg) JobEnded: {'identifier': 'my_interfaces_pkg', 'rc': 0}
+[12.176867] (-) EventReactorShutdown: {}

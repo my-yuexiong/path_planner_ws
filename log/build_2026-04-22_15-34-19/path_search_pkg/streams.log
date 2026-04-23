@@ -1,0 +1,26 @@
+[0.026s] Invoking command in '/home/yx/path_planner_ws/build/path_search_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/path_search_pkg -- -j2 -l2
+[0.171s] [35m[1mConsolidate compiler generated dependencies of target path_search[0m
+[0.226s] [ 33%] [32mBuilding CXX object CMakeFiles/path_search.dir/src/path_search.cpp.o[0m
+[12.438s] [ 66%] [32m[1mLinking CXX executable path_search[0m
+[13.040s] [100%] Built target path_search
+[13.082s] Invoked command in '/home/yx/path_planner_ws/build/path_search_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/path_search_pkg -- -j2 -l2
+[13.110s] Invoking command in '/home/yx/path_planner_ws/build/path_search_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/path_search_pkg
+[13.122s] -- Install configuration: ""
+[13.123s] -- Installing: /home/yx/path_planner_ws/install/path_search_pkg/lib/path_search_pkg/path_search
+[13.137s] -- Set runtime path of "/home/yx/path_planner_ws/install/path_search_pkg/lib/path_search_pkg/path_search" to ""
+[13.137s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/ament_index/resource_index/package_run_dependencies/path_search_pkg
+[13.137s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/ament_index/resource_index/parent_prefix_path/path_search_pkg
+[13.137s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/environment/ament_prefix_path.sh
+[13.137s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/environment/ament_prefix_path.dsv
+[13.137s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/environment/path.sh
+[13.137s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/environment/path.dsv
+[13.138s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/local_setup.bash
+[13.138s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/local_setup.sh
+[13.138s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/local_setup.zsh
+[13.138s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/local_setup.dsv
+[13.138s] -- Installing: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/package.dsv
+[13.142s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/ament_index/resource_index/packages/path_search_pkg
+[13.142s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/cmake/path_search_pkgConfig.cmake
+[13.142s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/cmake/path_search_pkgConfig-version.cmake
+[13.142s] -- Up-to-date: /home/yx/path_planner_ws/install/path_search_pkg/share/path_search_pkg/package.xml
+[13.145s] Invoked command in '/home/yx/path_planner_ws/build/path_search_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/path_search_pkg

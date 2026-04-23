@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target map_generator[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/map_generator.dir/src/grid_map.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/map_generator.dir/src/map_generator.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/map_generator.dir/src/main.cpp.o[0m
+[100%] [32m[1mLinking CXX executable map_generator[0m
+[100%] Built target map_generator
+-- Install configuration: ""
+-- Installing: /home/yx/path_planner_ws/install/map_generator_pkg/lib/map_generator_pkg/map_generator
+-- Set runtime path of "/home/yx/path_planner_ws/install/map_generator_pkg/lib/map_generator_pkg/map_generator" to ""
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/package_run_dependencies/map_generator_pkg
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/parent_prefix_path/map_generator_pkg
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/ament_prefix_path.sh
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/path.sh
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/path.dsv
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.bash
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.sh
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.zsh
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.dsv
+-- Installing: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/package.dsv
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/packages/map_generator_pkg
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/cmake/map_generator_pkgConfig.cmake
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/cmake/map_generator_pkgConfig-version.cmake
+-- Up-to-date: /home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/package.xml

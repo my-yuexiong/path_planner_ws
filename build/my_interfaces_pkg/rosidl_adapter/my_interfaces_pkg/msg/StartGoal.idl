@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from my_interfaces_pkg/msg/StartGoal.msg
+// generated code does not contain a copyright notice
+
+
+module my_interfaces_pkg {
+  module msg {
+    struct StartGoal {
+      int32 start_x;
+
+      int32 start_y;
+
+      int32 goal_x;
+
+      int32 goal_y;
+    };
+  };
+};

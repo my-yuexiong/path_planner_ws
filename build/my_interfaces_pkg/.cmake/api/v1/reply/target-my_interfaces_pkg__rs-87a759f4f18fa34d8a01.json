@@ -1,0 +1,73 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/yx/path_planner_ws/build/my_interfaces_pkg/my_interfaces_pkg__rs/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 35,
+				"parent" : 0
+			}
+		]
+	},
+	"id" : "my_interfaces_pkg__rs::@a41d9020d2a8b5ef70d5",
+	"name" : "my_interfaces_pkg__rs",
+	"paths" : 
+	{
+		"build" : "my_interfaces_pkg__rs",
+		"source" : "/home/yx/path_planner_ws/build/my_interfaces_pkg/my_interfaces_pkg__rs"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/yx/path_planner_ws/build/my_interfaces_pkg/my_interfaces_pkg__rs/CMakeFiles/my_interfaces_pkg__rs",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/yx/path_planner_ws/build/my_interfaces_pkg/my_interfaces_pkg__rs/CMakeFiles/my_interfaces_pkg__rs.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/yx/path_planner_ws/build/my_interfaces_pkg/rosidl_generator_rs/my_interfaces_pkg/rust/src/lib.rs.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

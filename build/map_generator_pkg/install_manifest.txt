@@ -1,0 +1,16 @@
+/home/yx/path_planner_ws/install/map_generator_pkg/lib/map_generator_pkg/map_generator
+/home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/package_run_dependencies/map_generator_pkg
+/home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/parent_prefix_path/map_generator_pkg
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/ament_prefix_path.sh
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/ament_prefix_path.dsv
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/path.sh
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/environment/path.dsv
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.bash
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.sh
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.zsh
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/local_setup.dsv
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/package.dsv
+/home/yx/path_planner_ws/install/map_generator_pkg/share/ament_index/resource_index/packages/map_generator_pkg
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/cmake/map_generator_pkgConfig.cmake
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/cmake/map_generator_pkgConfig-version.cmake
+/home/yx/path_planner_ws/install/map_generator_pkg/share/map_generator_pkg/package.xml
