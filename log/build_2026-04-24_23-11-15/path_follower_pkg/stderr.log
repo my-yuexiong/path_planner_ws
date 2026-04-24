@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:24 (ament_target_independencies):
+  Unknown CMake command "ament_target_independencies".
+
+[0m

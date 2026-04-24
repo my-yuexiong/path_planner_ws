@@ -1,0 +1,50 @@
+[0.025s] Invoking command in '/home/yx/path_planner_ws/build/path_follower_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/path_follower_pkg -- -j2 -l2
+[0.151s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.374s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.428s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.439s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.451s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.469s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.485s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.542s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.545s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.701s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.783s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.813s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.887s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.988s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.989s] -- Configured cppcheck include dirs: /home/yx/path_planner_ws/src/path_follower_pkg/include
+[0.989s] -- Configured cppcheck exclude dirs and/or files: 
+[0.990s] -- Added test 'lint_cmake' to check CMake code style
+[0.990s] -- Added test 'uncrustify' to check C / C++ code style
+[0.990s] -- Configured uncrustify additional arguments: 
+[0.990s] -- Added test 'xmllint' to check XML markup files
+[0.995s] -- Configuring done
+[1.019s] -- Generating done
+[1.028s] -- Build files have been written to: /home/yx/path_planner_ws/build/path_follower_pkg
+[1.069s] [35m[1mConsolidate compiler generated dependencies of target path_follow[0m
+[1.113s] [ 33%] [32mBuilding CXX object CMakeFiles/path_follow.dir/src/main.cpp.o[0m
+[1.118s] [ 66%] [32mBuilding CXX object CMakeFiles/path_follow.dir/src/path_follow.cpp.o[0m
+[13.313s] [100%] [32m[1mLinking CXX executable path_follow[0m
+[14.008s] [100%] Built target path_follow
+[14.037s] Invoked command in '/home/yx/path_planner_ws/build/path_follower_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --build /home/yx/path_planner_ws/build/path_follower_pkg -- -j2 -l2
+[14.058s] Invoking command in '/home/yx/path_planner_ws/build/path_follower_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/path_follower_pkg
+[14.070s] -- Install configuration: ""
+[14.075s] -- Installing: /home/yx/path_planner_ws/install/path_follower_pkg/lib/path_follower_pkg/path_follow
+[14.078s] -- Set runtime path of "/home/yx/path_planner_ws/install/path_follower_pkg/lib/path_follower_pkg/path_follow" to ""
+[14.079s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/package_run_dependencies/path_follower_pkg
+[14.080s] -- Installing: /home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/parent_prefix_path/path_follower_pkg
+[14.080s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/ament_prefix_path.sh
+[14.081s] -- Installing: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/ament_prefix_path.dsv
+[14.082s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/path.sh
+[14.082s] -- Installing: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/path.dsv
+[14.082s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.bash
+[14.082s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.sh
+[14.082s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.zsh
+[14.082s] -- Installing: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.dsv
+[14.082s] -- Installing: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/package.dsv
+[14.085s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/packages/path_follower_pkg
+[14.085s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/cmake/path_follower_pkgConfig.cmake
+[14.085s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/cmake/path_follower_pkgConfig-version.cmake
+[14.088s] -- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/package.xml
+[14.089s] Invoked command in '/home/yx/path_planner_ws/build/path_follower_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble /usr/bin/cmake --install /home/yx/path_planner_ws/build/path_follower_pkg

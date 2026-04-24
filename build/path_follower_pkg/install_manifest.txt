@@ -1,0 +1,16 @@
+/home/yx/path_planner_ws/install/path_follower_pkg/lib/path_follower_pkg/path_follow
+/home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/package_run_dependencies/path_follower_pkg
+/home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/parent_prefix_path/path_follower_pkg
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/ament_prefix_path.sh
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/ament_prefix_path.dsv
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/path.sh
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/path.dsv
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.bash
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.sh
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.zsh
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.dsv
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/package.dsv
+/home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/packages/path_follower_pkg
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/cmake/path_follower_pkgConfig.cmake
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/cmake/path_follower_pkgConfig-version.cmake
+/home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/package.xml
