@@ -58,13 +58,16 @@ void PathsPlan::handle_request(const std::shared_ptr<my_interfaces_pkg::srv::Pat
 
     if(!path_pubs_.count(id))
     {
+        rclcpp::QoS qos(10);
+        qos.transient_local();
         path_pubs_[id] = this->create_publisher<nav_msgs::msg::Path>(
-            "/robot_" + std::to_string(id) + "_path", 10
+            "/robot_" + std::to_string(id) + "_path", qos
         );
     }
 
     nav_msgs::msg::Path path_msgs;
     path_msgs.header.frame_id = "map";
+    path_msgs.header.stamp = this->now();
 
     for(auto& p : path)
     {
