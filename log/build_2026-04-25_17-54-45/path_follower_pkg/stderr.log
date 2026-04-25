@@ -1,0 +1,15 @@
+In file included from [01m[K/home/yx/path_planner_ws/src/path_follower_pkg/src/main.cpp:1[m[K:
+[01m[K/home/yx/path_planner_ws/src/path_follower_pkg/include/path_follower_pkg/path_follow.h:5:10:[m[K [01;31m[Kfatal error: [m[Kmy_interfaces_pkg/msg/path.hpp: No such file or directory
+    5 | #include [01;31m[K"my_interfaces_pkg/msg/path.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/path_follow.dir/build.make:76: CMakeFiles/path_follow.dir/src/main.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from [01m[K/home/yx/path_planner_ws/src/path_follower_pkg/src/path_follow.cpp:1[m[K:
+[01m[K/home/yx/path_planner_ws/src/path_follower_pkg/include/path_follower_pkg/path_follow.h:5:10:[m[K [01;31m[Kfatal error: [m[Kmy_interfaces_pkg/msg/path.hpp: No such file or directory
+    5 | #include [01;31m[K"my_interfaces_pkg/msg/path.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/path_follow.dir/build.make:90: CMakeFiles/path_follow.dir/src/path_follow.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/path_follow.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

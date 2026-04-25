@@ -12,7 +12,10 @@ find_package(ament_cmake REQUIRED)
 # find_package(<dependency> REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(geometry_msgs REQUIRED)
+find_package(my_interfaces_pkg REQUIRED)
 find_package(nav_msgs REQUIRED)
+find_package(tf2 REQUIRED)
+find_package(tf2_geometry_msgs REQUIRED)
 
 include_directories(include)
 
@@ -26,7 +29,10 @@ ament_target_dependencies(
   path_follow
   rclcpp
   geometry_msgs
+  my_interfaces_pkg
   nav_msgs
+  tf2_geometry_msgs
+  tf2
 )
 
 if(BUILD_TESTING)

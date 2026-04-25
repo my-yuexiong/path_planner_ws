@@ -1,0 +1,191 @@
+[0.000000] (-) TimerEvent: {}
+[0.000212] (-) JobUnselected: {'identifier': 'map_generator_pkg'}
+[0.000263] (-) JobUnselected: {'identifier': 'map_window_pkg'}
+[0.000277] (-) JobUnselected: {'identifier': 'my_interfaces_pkg'}
+[0.000287] (-) JobUnselected: {'identifier': 'path_search_pkg'}
+[0.001949] (-) JobUnselected: {'identifier': 'paths_plan_pkg'}
+[0.002001] (path_follower_pkg) JobQueued: {'identifier': 'path_follower_pkg', 'dependencies': OrderedDict()}
+[0.002040] (path_follower_pkg) JobStarted: {'identifier': 'path_follower_pkg'}
+[0.012375] (path_follower_pkg) JobProgress: {'identifier': 'path_follower_pkg', 'progress': 'cmake'}
+[0.012814] (path_follower_pkg) JobProgress: {'identifier': 'path_follower_pkg', 'progress': 'build'}
+[0.013538] (path_follower_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yx/path_planner_ws/build/path_follower_pkg', '--', '-j2', '-l2'], 'cwd': '/home/yx/path_planner_ws/build/path_follower_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yx'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg/lib:/home/yx/dev_ws/install/originbot_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yx'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1315'), ('SYSTEMD_EXEC_PID', '1470'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2754'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/yx/path_planner_ws/install:/home/yx/dev_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yx'), ('JOURNAL_STREAM', '8:22838'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yx-pc:@/tmp/.ICE-unix/1451,unix/yx-pc:/tmp/.ICE-unix/1451'), ('INVOCATION_ID', 'd752797d75e449ccbe4ac507b3127019'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.44FBO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9f1a5aa265.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yx/path_planner_ws/install/paths_plan_pkg:/home/yx/path_planner_ws/install/path_search_pkg:/home/yx/path_planner_ws/install/path_follower_pkg:/home/yx/path_planner_ws/install/map_window_pkg:/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yx/path_planner_ws/build/path_follower_pkg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/yx/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/yx/path_planner_ws/install/paths_plan_pkg:/home/yx/path_planner_ws/install/path_search_pkg:/home/yx/path_planner_ws/install/path_follower_pkg:/home/yx/path_planner_ws/install/map_window_pkg:/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble')]), 'shell': False}
+[0.099809] (-) TimerEvent: {}
+[0.108862] (path_follower_pkg) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target path_follow\x1b[0m\n'}
+[0.167177] (path_follower_pkg) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/path_follow.dir/src/path_follow.cpp.o\x1b[0m\n'}
+[0.200386] (-) TimerEvent: {}
+[0.301433] (-) TimerEvent: {}
+[0.403169] (-) TimerEvent: {}
+[0.505752] (-) TimerEvent: {}
+[0.606500] (-) TimerEvent: {}
+[0.710830] (-) TimerEvent: {}
+[0.811928] (-) TimerEvent: {}
+[0.915461] (-) TimerEvent: {}
+[1.016157] (-) TimerEvent: {}
+[1.116763] (-) TimerEvent: {}
+[1.218624] (-) TimerEvent: {}
+[1.319808] (-) TimerEvent: {}
+[1.422822] (-) TimerEvent: {}
+[1.523649] (-) TimerEvent: {}
+[1.629733] (-) TimerEvent: {}
+[1.730321] (-) TimerEvent: {}
+[1.831236] (-) TimerEvent: {}
+[1.932486] (-) TimerEvent: {}
+[2.033942] (-) TimerEvent: {}
+[2.136550] (-) TimerEvent: {}
+[2.237220] (-) TimerEvent: {}
+[2.337559] (-) TimerEvent: {}
+[2.440732] (-) TimerEvent: {}
+[2.542952] (-) TimerEvent: {}
+[2.645742] (-) TimerEvent: {}
+[2.748604] (-) TimerEvent: {}
+[2.849183] (-) TimerEvent: {}
+[2.950283] (-) TimerEvent: {}
+[3.051622] (-) TimerEvent: {}
+[3.153633] (-) TimerEvent: {}
+[3.256677] (-) TimerEvent: {}
+[3.357294] (-) TimerEvent: {}
+[3.461799] (-) TimerEvent: {}
+[3.562753] (-) TimerEvent: {}
+[3.664155] (-) TimerEvent: {}
+[3.768848] (-) TimerEvent: {}
+[3.869682] (-) TimerEvent: {}
+[3.971178] (-) TimerEvent: {}
+[4.072828] (-) TimerEvent: {}
+[4.174507] (-) TimerEvent: {}
+[4.274953] (-) TimerEvent: {}
+[4.377917] (-) TimerEvent: {}
+[4.478782] (-) TimerEvent: {}
+[4.579833] (-) TimerEvent: {}
+[4.681595] (-) TimerEvent: {}
+[4.782361] (-) TimerEvent: {}
+[4.883791] (-) TimerEvent: {}
+[4.985979] (-) TimerEvent: {}
+[5.088732] (-) TimerEvent: {}
+[5.190709] (-) TimerEvent: {}
+[5.292095] (-) TimerEvent: {}
+[5.393052] (-) TimerEvent: {}
+[5.494508] (-) TimerEvent: {}
+[5.596422] (-) TimerEvent: {}
+[5.696945] (-) TimerEvent: {}
+[5.798405] (-) TimerEvent: {}
+[5.899415] (-) TimerEvent: {}
+[6.001495] (-) TimerEvent: {}
+[6.102347] (-) TimerEvent: {}
+[6.204533] (-) TimerEvent: {}
+[6.306590] (-) TimerEvent: {}
+[6.409443] (-) TimerEvent: {}
+[6.514916] (-) TimerEvent: {}
+[6.617475] (-) TimerEvent: {}
+[6.721110] (-) TimerEvent: {}
+[6.822183] (-) TimerEvent: {}
+[6.922597] (-) TimerEvent: {}
+[7.030187] (-) TimerEvent: {}
+[7.134504] (-) TimerEvent: {}
+[7.235091] (-) TimerEvent: {}
+[7.335532] (-) TimerEvent: {}
+[7.437773] (-) TimerEvent: {}
+[7.540460] (-) TimerEvent: {}
+[7.641693] (-) TimerEvent: {}
+[7.742903] (-) TimerEvent: {}
+[7.843458] (-) TimerEvent: {}
+[7.947495] (-) TimerEvent: {}
+[8.049380] (-) TimerEvent: {}
+[8.150537] (-) TimerEvent: {}
+[8.251602] (-) TimerEvent: {}
+[8.355498] (-) TimerEvent: {}
+[8.456738] (-) TimerEvent: {}
+[8.560640] (-) TimerEvent: {}
+[8.662050] (-) TimerEvent: {}
+[8.763278] (-) TimerEvent: {}
+[8.864813] (-) TimerEvent: {}
+[8.969211] (-) TimerEvent: {}
+[9.069879] (-) TimerEvent: {}
+[9.174331] (-) TimerEvent: {}
+[9.275187] (-) TimerEvent: {}
+[9.377057] (-) TimerEvent: {}
+[9.479757] (-) TimerEvent: {}
+[9.580775] (-) TimerEvent: {}
+[9.681368] (-) TimerEvent: {}
+[9.783615] (-) TimerEvent: {}
+[9.884494] (-) TimerEvent: {}
+[9.985501] (-) TimerEvent: {}
+[10.086371] (-) TimerEvent: {}
+[10.187236] (-) TimerEvent: {}
+[10.289262] (-) TimerEvent: {}
+[10.390472] (-) TimerEvent: {}
+[10.493779] (-) TimerEvent: {}
+[10.595046] (-) TimerEvent: {}
+[10.695768] (-) TimerEvent: {}
+[10.797425] (-) TimerEvent: {}
+[10.900164] (-) TimerEvent: {}
+[11.005275] (-) TimerEvent: {}
+[11.108517] (-) TimerEvent: {}
+[11.209251] (-) TimerEvent: {}
+[11.311656] (-) TimerEvent: {}
+[11.413031] (-) TimerEvent: {}
+[11.513768] (-) TimerEvent: {}
+[11.617408] (-) TimerEvent: {}
+[11.718218] (-) TimerEvent: {}
+[11.819855] (-) TimerEvent: {}
+[11.923567] (-) TimerEvent: {}
+[12.024115] (-) TimerEvent: {}
+[12.124558] (-) TimerEvent: {}
+[12.227294] (-) TimerEvent: {}
+[12.328887] (-) TimerEvent: {}
+[12.429694] (-) TimerEvent: {}
+[12.530769] (-) TimerEvent: {}
+[12.632194] (-) TimerEvent: {}
+[12.733901] (-) TimerEvent: {}
+[12.835318] (-) TimerEvent: {}
+[12.937355] (-) TimerEvent: {}
+[13.039386] (-) TimerEvent: {}
+[13.140867] (-) TimerEvent: {}
+[13.241637] (-) TimerEvent: {}
+[13.342673] (-) TimerEvent: {}
+[13.447465] (-) TimerEvent: {}
+[13.548278] (-) TimerEvent: {}
+[13.649648] (-) TimerEvent: {}
+[13.750248] (-) TimerEvent: {}
+[13.851549] (-) TimerEvent: {}
+[13.952377] (-) TimerEvent: {}
+[14.053131] (-) TimerEvent: {}
+[14.154172] (-) TimerEvent: {}
+[14.259939] (-) TimerEvent: {}
+[14.334936] (path_follower_pkg) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable path_follow\x1b[0m\n'}
+[14.360555] (-) TimerEvent: {}
+[14.462445] (-) TimerEvent: {}
+[14.564888] (-) TimerEvent: {}
+[14.665697] (-) TimerEvent: {}
+[14.766759] (-) TimerEvent: {}
+[14.868014] (-) TimerEvent: {}
+[14.969620] (-) TimerEvent: {}
+[15.071269] (-) TimerEvent: {}
+[15.147824] (path_follower_pkg) StdoutLine: {'line': b'[100%] Built target path_follow\n'}
+[15.171509] (-) TimerEvent: {}
+[15.221589] (path_follower_pkg) CommandEnded: {'returncode': 0}
+[15.286760] (path_follower_pkg) JobProgress: {'identifier': 'path_follower_pkg', 'progress': 'install'}
+[15.286873] (-) TimerEvent: {}
+[15.323886] (path_follower_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yx/path_planner_ws/build/path_follower_pkg'], 'cwd': '/home/yx/path_planner_ws/build/path_follower_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yx'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg/lib:/home/yx/dev_ws/install/originbot_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yx'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1315'), ('SYSTEMD_EXEC_PID', '1470'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2754'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/yx/path_planner_ws/install:/home/yx/dev_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yx'), ('JOURNAL_STREAM', '8:22838'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yx-pc:@/tmp/.ICE-unix/1451,unix/yx-pc:/tmp/.ICE-unix/1451'), ('INVOCATION_ID', 'd752797d75e449ccbe4ac507b3127019'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.44FBO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9f1a5aa265.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yx/path_planner_ws/install/paths_plan_pkg:/home/yx/path_planner_ws/install/path_search_pkg:/home/yx/path_planner_ws/install/path_follower_pkg:/home/yx/path_planner_ws/install/map_window_pkg:/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yx/path_planner_ws/build/path_follower_pkg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yx/path_planner_ws/install/my_interfaces_pkg/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_viz/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_demo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_msgs/local/lib/python3.10/dist-packages:/home/yx/dev_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_gazebo/lib/python3.10/site-packages:/home/yx/dev_ws/install/originbot_description/lib/python3.10/site-packages:/home/yx/dev_ws/install/line_follower_model/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/yx/path_planner_ws/install/paths_plan_pkg:/home/yx/path_planner_ws/install/path_search_pkg:/home/yx/path_planner_ws/install/path_follower_pkg:/home/yx/path_planner_ws/install/map_window_pkg:/home/yx/path_planner_ws/install/my_interfaces_pkg:/home/yx/path_planner_ws/install/map_generator_pkg:/home/yx/dev_ws/install/originbot_send_goal:/home/yx/dev_ws/install/originbot_qrcode_detect:/home/yx/dev_ws/install/originbot_navigation:/home/yx/dev_ws/install/originbot_msgs:/home/yx/dev_ws/install/originbot_app:/home/yx/dev_ws/install/originbot_viz:/home/yx/dev_ws/install/originbot_demo:/home/yx/dev_ws/install/originbot_gazebo_harmonic:/home/yx/dev_ws/install/originbot_gazebo_fortress:/home/yx/dev_ws/install/originbot_gazebo:/home/yx/dev_ws/install/originbot_description:/home/yx/dev_ws/install/line_follower_model:/opt/ros/humble')]), 'shell': False}
+[15.352774] (path_follower_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.354570] (path_follower_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/path_follower_pkg/lib/path_follower_pkg/path_follow\n'}
+[15.363732] (path_follower_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/yx/path_planner_ws/install/path_follower_pkg/lib/path_follower_pkg/path_follow" to ""\n'}
+[15.365608] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/package_run_dependencies/path_follower_pkg\n'}
+[15.366746] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/parent_prefix_path/path_follower_pkg\n'}
+[15.368094] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/ament_prefix_path.sh\n'}
+[15.368548] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/ament_prefix_path.dsv\n'}
+[15.368641] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/path.sh\n'}
+[15.369601] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/environment/path.dsv\n'}
+[15.369688] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.bash\n'}
+[15.369861] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.sh\n'}
+[15.369928] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.zsh\n'}
+[15.370147] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/local_setup.dsv\n'}
+[15.370222] (path_follower_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/package.dsv\n'}
+[15.371274] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/ament_index/resource_index/packages/path_follower_pkg\n'}
+[15.371771] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/cmake/path_follower_pkgConfig.cmake\n'}
+[15.372995] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/cmake/path_follower_pkgConfig-version.cmake\n'}
+[15.373111] (path_follower_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/yx/path_planner_ws/install/path_follower_pkg/share/path_follower_pkg/package.xml\n'}
+[15.380010] (path_follower_pkg) CommandEnded: {'returncode': 0}
+[15.393335] (-) TimerEvent: {}
+[15.508217] (path_follower_pkg) JobEnded: {'identifier': 'path_follower_pkg', 'rc': 0}
+[15.511079] (-) TimerEvent: {}
+[15.511626] (-) EventReactorShutdown: {}

@@ -1,0 +1,8 @@
+[01m[K/home/yx/path_planner_ws/src/path_follower_pkg/src/path_follow.cpp:[m[K In member function ‘[01m[Kvoid PathFollow::path_received_callback(my_interfaces_pkg::msg::Path_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/yx/path_planner_ws/src/path_follower_pkg/src/path_follow.cpp:34:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   34 |     for(size_t i = 0; [01;35m[Ki < path_length_[m[K; i++)
+      |                       [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/yx/path_planner_ws/src/path_follower_pkg/src/path_follow.cpp:[m[K In member function ‘[01m[Kvoid PathFollow::follow(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/yx/path_planner_ws/src/path_follower_pkg/src/path_follow.cpp:84:14:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Pose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   84 |     if([01;35m[Kindex >= path_.size()[m[K)
+      |        [01;35m[K~~~~~~^~~~~~~~~~~~~~~[m[K
