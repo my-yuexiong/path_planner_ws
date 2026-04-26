@@ -72,18 +72,12 @@ bool PathFollow::to_pose(const Odometry::SharedPtr msg, const Pose& goal_pos)
         return true;
     }
 
-    if(fabs(angle) > angle_error)
-    {
-        message.linear.x = 0.0;
-        message.angular.z = k * angle;
-    }
-    else
-    {
-        message.linear.x = k * distance;
-        message.angular.z = 0.0;
-    }
+    double linear = std::min(max_speed, k * distance);
+    double angle_scale = std::max(0.0, 1.0 - fabs(angle));
+    message.linear.x = linear * angle_scale;
 
-    if(message.linear.x > max_speed) message.linear.x = max_speed;
+    message.angular.z = std::clamp(k * angle, -max_angular, max_angular);
+
     cmd_vel_pub_->publish(message);
     return false;
 }

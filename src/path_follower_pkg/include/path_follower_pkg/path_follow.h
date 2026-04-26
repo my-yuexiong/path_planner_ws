@@ -55,6 +55,7 @@ private:
     double angle_error{0.1};
     double k{1.0};
     double max_speed{1.0};
+    double max_angular{1.0};
 
     void timer_callback();
     void odom_received_callback(const Odometry::SharedPtr msg);
