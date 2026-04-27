@@ -1,0 +1,14 @@
+Metadata-Version: 2.1
+Name: rl-controller-pkg
+Version: 0.0.0
+Summary: RL controller for robot
+Home-page: UNKNOWN
+Maintainer: yx
+Maintainer-email: 2352514181@qq.com
+License: Apache-2.0
+Platform: UNKNOWN
+Provides-Extra: test
+License-File: LICENSE
+
+UNKNOWN
+

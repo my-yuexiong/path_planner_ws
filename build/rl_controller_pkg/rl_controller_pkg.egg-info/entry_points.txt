@@ -1,0 +1,3 @@
+[console_scripts]
+rl_controller = rl_controller_pkg.rl_controller_node:main
+
