@@ -1,0 +1,22 @@
+[0.558s] Invoking command in '/home/yx/path_planner_ws/src/rl_controller_pkg': PYTHONPATH=/home/yx/path_planner_ws/build/rl_controller_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yx/path_planner_ws/install/rl_controller_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rl_controller_pkg build --build-base /home/yx/path_planner_ws/build/rl_controller_pkg/build install --record /home/yx/path_planner_ws/build/rl_controller_pkg/install.log --single-version-externally-managed install_data
+[0.829s] running egg_info
+[0.830s] writing ../../build/rl_controller_pkg/rl_controller_pkg.egg-info/PKG-INFO
+[0.830s] writing dependency_links to ../../build/rl_controller_pkg/rl_controller_pkg.egg-info/dependency_links.txt
+[0.831s] writing entry points to ../../build/rl_controller_pkg/rl_controller_pkg.egg-info/entry_points.txt
+[0.832s] writing requirements to ../../build/rl_controller_pkg/rl_controller_pkg.egg-info/requires.txt
+[0.832s] writing top-level names to ../../build/rl_controller_pkg/rl_controller_pkg.egg-info/top_level.txt
+[0.835s] reading manifest file '../../build/rl_controller_pkg/rl_controller_pkg.egg-info/SOURCES.txt'
+[0.835s] adding license file 'LICENSE'
+[0.836s] writing manifest file '../../build/rl_controller_pkg/rl_controller_pkg.egg-info/SOURCES.txt'
+[0.838s] running build
+[0.838s] running build_py
+[0.838s] running install
+[0.838s] running install_lib
+[0.841s] running install_data
+[0.841s] running install_egg_info
+[0.841s] removing '/home/yx/path_planner_ws/install/rl_controller_pkg/lib/python3.10/site-packages/rl_controller_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.844s] Copying ../../build/rl_controller_pkg/rl_controller_pkg.egg-info to /home/yx/path_planner_ws/install/rl_controller_pkg/lib/python3.10/site-packages/rl_controller_pkg-0.0.0-py3.10.egg-info
+[0.849s] running install_scripts
+[0.880s] Installing rl_controller script to /home/yx/path_planner_ws/install/rl_controller_pkg/lib/rl_controller_pkg
+[0.881s] writing list of installed files to '/home/yx/path_planner_ws/build/rl_controller_pkg/install.log'
+[0.920s] Invoked command in '/home/yx/path_planner_ws/src/rl_controller_pkg' returned '0': PYTHONPATH=/home/yx/path_planner_ws/build/rl_controller_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yx/path_planner_ws/install/rl_controller_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rl_controller_pkg build --build-base /home/yx/path_planner_ws/build/rl_controller_pkg/build install --record /home/yx/path_planner_ws/build/rl_controller_pkg/install.log --single-version-externally-managed install_data

@@ -51,7 +51,7 @@ private:
     double convert_k{0.3};
     bool is_path_received{false};
 
-    double distance_error{0.1};
+    double distance_error{0.05};
     double angle_error{0.1};
     double k{1.0};
     double max_speed{1.0};
